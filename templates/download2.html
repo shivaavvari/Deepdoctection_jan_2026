@@ -1,0 +1,79 @@
+{% extends "base.html" %}
+
+
+
+
+{% block content %}
+
+   <table class="table" style="color: blanchedalmond;">
+  <thead>
+    <tr>
+      <th scope="col">#</th>
+      <th scope="col">Type</th>
+
+      <th scope="col">Handle</th>
+
+    </tr>
+  </thead>
+  <tbody>
+  
+
+    <tr>
+      <th scope="row">1</th>
+      <td>Download Upload file</td>
+     
+      <td><div class="d-grid gap-2">
+        
+         <a href="/download_process_upload/" class="btn btn-info" role="button">download Upload file from Imacx</a>
+       
+         
+         
+ </div>
+</td>
+    </tr>
+
+    <tr>
+      <th scope="row">2</th>
+      <td>Download Files in test.csv</td>
+     
+      <td><div class="d-grid gap-2">
+        
+         <a href="/downloads_file/" class="btn btn-info" role="button">Download files</a>
+
+         
+         
+ </div>
+</td>
+    </tr>
+    <tr>
+      <th scope="row">3</th>
+      <td>Upload Closing and Extract Files</td>
+     
+      <td><div class="d-grid gap-2">
+        
+         <a href="/upload_file/" class="btn btn-info" role="button">Uploads</a>
+ 
+         
+         
+ </div>
+</td>
+    </tr>
+    <tr>
+      <th scope="row">4</th>
+      <td>Create Database Tables</td>
+     
+      <td><div class="d-grid gap-2">
+        
+               <a href="/create_database/" class="btn btn-info" role="button">Create Database Tables</a>
+  
+         
+         
+ </div>
+</td>
+    </tr>
+  </tbody>
+</table>
+{{context}}
+
+
+{% endblock%}

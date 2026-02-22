@@ -1,0 +1,67 @@
+{% extends "base.html" %}
+
+
+{% block content %}
+
+
+    <table class="table" style="color: blanchedalmond;">
+  <thead>
+    <tr>
+      <th scope="col">#</th>
+      <th scope="col">Type</th>
+      <th scope="col">Count</th>
+      <th scope="col">Handle</th>
+     
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">1</th>
+      <td> JPEG files</td>
+      <td>{{jpeg_count}}|{{skipped_jpeg_count}}</td>
+      <td><a href="/jpeg_file/">Click here to view jpeg file details</a></td>
+    
+<tr>
+      <th scope="row">2</th>
+      <td>JPG files</td>
+      <td>{{jpg_count}}|{{skipped_jpg_count}}</td>
+      <td><a href="/jpg_file/">Click here to view jpg file details</a></td>
+    </tr>
+
+<tr>
+      <th scope="row">3</th>
+      <td>png files</td>
+      <td>{{png_count}}|{{skipped_png_count}}</td>
+      <td><a href="/png_file/">Click here to view png file details</a></td>
+     </tr>
+
+
+
+    <tr>
+      <th scope="row">4</th>
+      <td>Pdf files</td>
+      <td>{{pdf_count}}|{{skipped_pdf_count}}</td>
+      <td><a href="/pdf_file/">Click here to view pdf file details</a>
+     </td>
+   
+    </tr>
+    <tr>
+      <th scope="row">5</th>
+      <td>Xls files</td>
+      <td>{{xls_count}}|{{skipped_xls_count}}</td>
+      <td><a href="/xls_file/">Click here to view xls file details</a>
+     </td>
+      </tr>
+<tr>
+      <th scope="row">6</th>
+      <td>Xlsx files</td>
+      <td>{{xlsx_count}}|{{skipped_xlsx_count}}</td>
+      <td><a href="/xlsx_file/">Click here to view Xlsx file details</a>
+     </td>
+   
+    </tr>
+
+  </tbody>
+</table> 
+   
+{% endblock %}

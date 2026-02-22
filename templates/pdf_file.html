@@ -1,0 +1,75 @@
+{% extends "base.html" %}
+
+
+
+
+{% block content %}
+   <table class="table" style="color: blanchedalmond;">
+  <thead>
+    <tr>
+      <th scope="col">#</th>
+      <th scope="col">Type</th>
+
+      <th scope="col">Handle</th>
+
+    </tr>
+  </thead>
+  <tbody>
+  
+
+    <tr>
+      <th scope="row">1</th>
+      <td>PDF files</td>
+     
+      <td><div class="d-grid gap-2">
+        
+         <a href="/download_file/" class="btn btn-info" role="button">OCR PDF</a>
+       
+         
+         
+ </div>
+</td>
+    </tr>
+
+    <tr>
+      <th scope="row">2</th>
+      <td>PDF OCR files</td>
+     
+      <td><div class="d-grid gap-2">
+        
+         <a href="/converted_ocr_pdf_file/" class="btn btn-info" role="button">OCR PDF OCR</a>
+
+         
+         
+ </div>
+</td>
+    </tr>
+    <tr>
+      <th scope="row">3</th>
+      <td>PDF TABULA files</td>
+     
+      <td><div class="d-grid gap-2">
+        
+         <a href="/converted_tabula_file/" class="btn btn-info" role="button">OCR Tabula PDF</a>
+ 
+         
+         
+ </div>
+</td>
+    </tr>
+    <tr>
+      <th scope="row">4</th>
+      <td>SKIPPED PDF files</td>
+     
+      <td><div class="d-grid gap-2">
+        
+               <a href="/skipped_pdf_file/" class="btn btn-info" role="button">Skipped OCR PDF</a>
+  
+         
+         
+ </div>
+</td>
+    </tr>
+  </tbody>
+</table>
+{% endblock%}

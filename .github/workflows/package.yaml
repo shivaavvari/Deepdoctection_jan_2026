@@ -1,0 +1,32 @@
+name: build_push_pypi
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    # Allows manual triggering from GitHub UI
+
+jobs:
+  build_and_upload:
+    name: build_push_pypi_package
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.9"
+
+      - name: Install dependencies
+        run: pip install setuptools wheel twine
+
+      - name: Build package
+        run: make package
+
+      - name: Upload to PyPI
+        env:
+          PYPI_TOKEN: ${{ secrets.PYPI_TOKEN }}
+        run: twine upload dist/* --verbose -u __token__ -p "$PYPI_TOKEN"

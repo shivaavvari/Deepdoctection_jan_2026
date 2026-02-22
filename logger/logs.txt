@@ -1,0 +1,1681 @@
+Downloaded upload file at Sat Feb 21 12:40:39 2026
+Downloaded upload file at Sat Feb 21 17:49:12 2026
+Downloaded upload file at Sat Feb 21 17:49:27 2026
+Downloaded upload file at Sat Feb 21 17:55:00 2026
+Split test and Date upload file at Sat Feb 21 17:55:01 2026
+Downloaded upload file at Sat Feb 21 18:06:12 2026
+Split test and Date upload file at Sat Feb 21 18:06:14 2026
+created pdf_files table at Sat Feb 21 18:27:09 2026
+created pdf_files table at Sat Feb 21 18:27:09 2026
+created pdf_files table at Sat Feb 21 18:27:09 2026
+created pdf_files table at Sat Feb 21 18:27:09 2026
+created pdf_files table at Sat Feb 21 18:27:09 2026
+created pdf_files table at Sat Feb 21 18:27:09 2026
+created pdf_files table at Sat Feb 21 18:27:09 2026
+created pdf_files table at Sat Feb 21 18:30:49 2026
+created jpeg_files table at Sat Feb 21 18:30:49 2026
+created xls_files table at Sat Feb 21 18:30:49 2026
+created xlsx_files table at Sat Feb 21 18:30:49 2026
+created csv_files table at Sat Feb 21 18:30:49 2026
+created MAximus Closing_files table at Sat Feb 21 18:30:49 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 18:30:49 2026
+created upload_files table at Sat Feb 21 18:30:49 2026
+created pdf_files table at Sat Feb 21 19:30:32 2026
+created jpeg_files table at Sat Feb 21 19:30:32 2026
+created xls_files table at Sat Feb 21 19:30:32 2026
+created xlsx_files table at Sat Feb 21 19:30:32 2026
+created csv_files table at Sat Feb 21 19:30:32 2026
+created MAximus Closing_files table at Sat Feb 21 19:30:32 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 19:30:32 2026
+created upload_files table at Sat Feb 21 19:30:32 2026
+created pdf_files table at Sat Feb 21 19:37:24 2026
+created jpeg_files table at Sat Feb 21 19:37:24 2026
+created xls_files table at Sat Feb 21 19:37:24 2026
+created xlsx_files table at Sat Feb 21 19:37:24 2026
+created csv_files table at Sat Feb 21 19:37:24 2026
+created MAximus Closing_files table at Sat Feb 21 19:37:24 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 19:37:24 2026
+created upload_files table at Sat Feb 21 19:37:24 2026
+created pdf_files table at Sat Feb 21 19:39:05 2026
+created jpeg_files table at Sat Feb 21 19:39:05 2026
+created xls_files table at Sat Feb 21 19:39:05 2026
+created xlsx_files table at Sat Feb 21 19:39:05 2026
+created csv_files table at Sat Feb 21 19:39:05 2026
+created MAximus Closing_files table at Sat Feb 21 19:39:05 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 19:39:05 2026
+created upload_files table at Sat Feb 21 19:39:05 2026
+created pdf_files table at Sat Feb 21 19:40:18 2026
+created jpeg_files table at Sat Feb 21 19:40:18 2026
+created xls_files table at Sat Feb 21 19:40:18 2026
+created xlsx_files table at Sat Feb 21 19:40:18 2026
+created csv_files table at Sat Feb 21 19:40:18 2026
+created MAximus Closing_files table at Sat Feb 21 19:40:18 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 19:40:18 2026
+created upload_files table at Sat Feb 21 19:40:18 2026
+created pdf_files table at Sat Feb 21 19:40:44 2026
+created jpeg_files table at Sat Feb 21 19:40:44 2026
+created xls_files table at Sat Feb 21 19:40:44 2026
+created xlsx_files table at Sat Feb 21 19:40:44 2026
+created csv_files table at Sat Feb 21 19:40:44 2026
+created MAximus Closing_files table at Sat Feb 21 19:40:44 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 19:40:44 2026
+created upload_files table at Sat Feb 21 19:40:44 2026
+created pdf_files table at Sat Feb 21 19:40:45 2026
+created jpeg_files table at Sat Feb 21 19:40:45 2026
+created xls_files table at Sat Feb 21 19:40:45 2026
+created xlsx_files table at Sat Feb 21 19:40:45 2026
+created csv_files table at Sat Feb 21 19:40:45 2026
+created MAximus Closing_files table at Sat Feb 21 19:40:45 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 19:40:45 2026
+created upload_files table at Sat Feb 21 19:40:45 2026
+created pdf_files table at Sat Feb 21 19:40:49 2026
+created jpeg_files table at Sat Feb 21 19:40:49 2026
+created xls_files table at Sat Feb 21 19:40:49 2026
+created xlsx_files table at Sat Feb 21 19:40:49 2026
+created csv_files table at Sat Feb 21 19:40:49 2026
+created MAximus Closing_files table at Sat Feb 21 19:40:49 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 19:40:49 2026
+created upload_files table at Sat Feb 21 19:40:49 2026
+created pdf_files table at Sat Feb 21 19:41:08 2026
+created jpeg_files table at Sat Feb 21 19:41:08 2026
+created xls_files table at Sat Feb 21 19:41:08 2026
+created xlsx_files table at Sat Feb 21 19:41:08 2026
+created csv_files table at Sat Feb 21 19:41:08 2026
+created MAximus Closing_files table at Sat Feb 21 19:41:08 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 19:41:08 2026
+created upload_files table at Sat Feb 21 19:41:08 2026
+created pdf_files table at Sat Feb 21 19:41:08 2026
+created jpeg_files table at Sat Feb 21 19:41:08 2026
+created xls_files table at Sat Feb 21 19:41:08 2026
+created xlsx_files table at Sat Feb 21 19:41:08 2026
+created csv_files table at Sat Feb 21 19:41:08 2026
+created MAximus Closing_files table at Sat Feb 21 19:41:08 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 19:41:08 2026
+created upload_files table at Sat Feb 21 19:41:08 2026
+created pdf_files table at Sat Feb 21 19:41:09 2026
+created jpeg_files table at Sat Feb 21 19:41:09 2026
+created xls_files table at Sat Feb 21 19:41:09 2026
+created xlsx_files table at Sat Feb 21 19:41:09 2026
+created csv_files table at Sat Feb 21 19:41:09 2026
+created MAximus Closing_files table at Sat Feb 21 19:41:09 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 19:41:09 2026
+created upload_files table at Sat Feb 21 19:41:09 2026
+created pdf_files table at Sat Feb 21 19:41:47 2026
+created jpeg_files table at Sat Feb 21 19:41:47 2026
+created xls_files table at Sat Feb 21 19:41:47 2026
+created xlsx_files table at Sat Feb 21 19:41:47 2026
+created csv_files table at Sat Feb 21 19:41:47 2026
+created MAximus Closing_files table at Sat Feb 21 19:41:47 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 19:41:47 2026
+created upload_files table at Sat Feb 21 19:41:47 2026
+created pdf_files table at Sat Feb 21 19:42:37 2026
+created jpeg_files table at Sat Feb 21 19:42:37 2026
+created xls_files table at Sat Feb 21 19:42:37 2026
+created xlsx_files table at Sat Feb 21 19:42:37 2026
+created csv_files table at Sat Feb 21 19:42:37 2026
+created MAximus Closing_files table at Sat Feb 21 19:42:37 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 19:42:37 2026
+created upload_files table at Sat Feb 21 19:42:37 2026
+created pdf_files table at Sat Feb 21 19:43:17 2026
+created jpeg_files table at Sat Feb 21 19:43:17 2026
+created xls_files table at Sat Feb 21 19:43:17 2026
+created xlsx_files table at Sat Feb 21 19:43:17 2026
+created csv_files table at Sat Feb 21 19:43:17 2026
+created MAximus Closing_files table at Sat Feb 21 19:43:17 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 19:43:17 2026
+created upload_files table at Sat Feb 21 19:43:17 2026
+created pdf_files table at Sat Feb 21 19:44:17 2026
+created jpeg_files table at Sat Feb 21 19:44:17 2026
+created xls_files table at Sat Feb 21 19:44:17 2026
+created xlsx_files table at Sat Feb 21 19:44:17 2026
+created csv_files table at Sat Feb 21 19:44:17 2026
+created MAximus Closing_files table at Sat Feb 21 19:44:17 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 19:44:17 2026
+created upload_files table at Sat Feb 21 19:44:17 2026
+created pdf_files table at Sat Feb 21 22:10:59 2026
+created jpeg_files table at Sat Feb 21 22:10:59 2026
+created xls_files table at Sat Feb 21 22:10:59 2026
+created xlsx_files table at Sat Feb 21 22:10:59 2026
+created csv_files table at Sat Feb 21 22:10:59 2026
+created MAximus Closing_files table at Sat Feb 21 22:10:59 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 22:10:59 2026
+created upload_files table at Sat Feb 21 22:10:59 2026
+created pdf_files table at Sat Feb 21 22:11:50 2026
+created jpeg_files table at Sat Feb 21 22:11:50 2026
+created xls_files table at Sat Feb 21 22:11:50 2026
+created xlsx_files table at Sat Feb 21 22:11:50 2026
+created csv_files table at Sat Feb 21 22:11:50 2026
+created MAximus Closing_files table at Sat Feb 21 22:11:50 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 22:11:50 2026
+created upload_files table at Sat Feb 21 22:11:50 2026
+created pdf_files table at Sat Feb 21 22:11:51 2026
+created jpeg_files table at Sat Feb 21 22:11:51 2026
+created xls_files table at Sat Feb 21 22:11:51 2026
+created xlsx_files table at Sat Feb 21 22:11:51 2026
+created csv_files table at Sat Feb 21 22:11:51 2026
+created MAximus Closing_files table at Sat Feb 21 22:11:51 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 22:11:51 2026
+created upload_files table at Sat Feb 21 22:11:51 2026
+created pdf_files table at Sat Feb 21 22:12:45 2026
+created jpeg_files table at Sat Feb 21 22:12:45 2026
+created xls_files table at Sat Feb 21 22:12:45 2026
+created xlsx_files table at Sat Feb 21 22:12:45 2026
+created csv_files table at Sat Feb 21 22:12:45 2026
+created MAximus Closing_files table at Sat Feb 21 22:12:45 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 22:12:45 2026
+created upload_files table at Sat Feb 21 22:12:45 2026
+created pdf_files table at Sat Feb 21 22:16:07 2026
+created jpeg_files table at Sat Feb 21 22:16:07 2026
+created xls_files table at Sat Feb 21 22:16:07 2026
+created xlsx_files table at Sat Feb 21 22:16:07 2026
+created csv_files table at Sat Feb 21 22:16:07 2026
+created MAximus Closing_files table at Sat Feb 21 22:16:07 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 22:16:07 2026
+created upload_files table at Sat Feb 21 22:16:07 2026
+created pdf_files table at Sat Feb 21 22:18:36 2026
+created jpeg_files table at Sat Feb 21 22:18:36 2026
+created xls_files table at Sat Feb 21 22:18:36 2026
+created xlsx_files table at Sat Feb 21 22:18:36 2026
+created csv_files table at Sat Feb 21 22:18:36 2026
+created MAximus Closing_files table at Sat Feb 21 22:18:36 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 22:18:36 2026
+created upload_files table at Sat Feb 21 22:18:36 2026
+created pdf_files table at Sat Feb 21 22:21:04 2026
+created jpeg_files table at Sat Feb 21 22:21:04 2026
+created xls_files table at Sat Feb 21 22:21:04 2026
+created xlsx_files table at Sat Feb 21 22:21:04 2026
+created csv_files table at Sat Feb 21 22:21:04 2026
+created MAximus Closing_files table at Sat Feb 21 22:21:04 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 22:21:04 2026
+created upload_files table at Sat Feb 21 22:21:04 2026
+created pdf_files table at Sat Feb 21 22:21:51 2026
+created jpeg_files table at Sat Feb 21 22:21:51 2026
+created xls_files table at Sat Feb 21 22:21:51 2026
+created xlsx_files table at Sat Feb 21 22:21:51 2026
+created csv_files table at Sat Feb 21 22:21:51 2026
+created MAximus Closing_files table at Sat Feb 21 22:21:51 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 22:21:51 2026
+created upload_files table at Sat Feb 21 22:21:51 2026
+created pdf_files table at Sat Feb 21 22:23:36 2026
+created jpeg_files table at Sat Feb 21 22:23:36 2026
+created xls_files table at Sat Feb 21 22:23:36 2026
+created xlsx_files table at Sat Feb 21 22:23:36 2026
+created csv_files table at Sat Feb 21 22:23:36 2026
+created MAximus Closing_files table at Sat Feb 21 22:23:36 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 22:23:36 2026
+created upload_files table at Sat Feb 21 22:23:36 2026
+created pdf_files table at Sat Feb 21 22:26:13 2026
+created jpeg_files table at Sat Feb 21 22:26:13 2026
+created xls_files table at Sat Feb 21 22:26:13 2026
+created xlsx_files table at Sat Feb 21 22:26:13 2026
+created csv_files table at Sat Feb 21 22:26:13 2026
+created MAximus Closing_files table at Sat Feb 21 22:26:13 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 22:26:13 2026
+created upload_files table at Sat Feb 21 22:26:13 2026
+created pdf_files table at Sat Feb 21 22:28:10 2026
+created jpeg_files table at Sat Feb 21 22:28:10 2026
+created xls_files table at Sat Feb 21 22:28:10 2026
+created xlsx_files table at Sat Feb 21 22:28:10 2026
+created csv_files table at Sat Feb 21 22:28:10 2026
+created MAximus Closing_files table at Sat Feb 21 22:28:10 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 22:28:10 2026
+created upload_files table at Sat Feb 21 22:28:10 2026
+created pdf_files table at Sat Feb 21 22:28:23 2026
+created jpeg_files table at Sat Feb 21 22:28:23 2026
+created xls_files table at Sat Feb 21 22:28:23 2026
+created xlsx_files table at Sat Feb 21 22:28:23 2026
+created csv_files table at Sat Feb 21 22:28:23 2026
+created MAximus Closing_files table at Sat Feb 21 22:28:23 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 22:28:23 2026
+created upload_files table at Sat Feb 21 22:28:23 2026
+created pdf_files table at Sat Feb 21 22:30:25 2026
+created jpeg_files table at Sat Feb 21 22:30:25 2026
+created xls_files table at Sat Feb 21 22:30:25 2026
+created xlsx_files table at Sat Feb 21 22:30:25 2026
+created csv_files table at Sat Feb 21 22:30:25 2026
+created MAximus Closing_files table at Sat Feb 21 22:30:25 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 22:30:25 2026
+created upload_files table at Sat Feb 21 22:30:25 2026
+created pdf_files table at Sat Feb 21 22:30:27 2026
+created jpeg_files table at Sat Feb 21 22:30:27 2026
+created xls_files table at Sat Feb 21 22:30:27 2026
+created xlsx_files table at Sat Feb 21 22:30:27 2026
+created csv_files table at Sat Feb 21 22:30:27 2026
+created MAximus Closing_files table at Sat Feb 21 22:30:27 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 22:30:27 2026
+created upload_files table at Sat Feb 21 22:30:27 2026
+created pdf_files table at Sat Feb 21 22:30:32 2026
+created jpeg_files table at Sat Feb 21 22:30:32 2026
+created xls_files table at Sat Feb 21 22:30:32 2026
+created xlsx_files table at Sat Feb 21 22:30:32 2026
+created csv_files table at Sat Feb 21 22:30:32 2026
+created MAximus Closing_files table at Sat Feb 21 22:30:32 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 22:30:32 2026
+created upload_files table at Sat Feb 21 22:30:32 2026
+created pdf_files table at Sat Feb 21 22:30:39 2026
+created jpeg_files table at Sat Feb 21 22:30:39 2026
+created xls_files table at Sat Feb 21 22:30:39 2026
+created xlsx_files table at Sat Feb 21 22:30:39 2026
+created csv_files table at Sat Feb 21 22:30:39 2026
+created MAximus Closing_files table at Sat Feb 21 22:30:39 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 22:30:39 2026
+created upload_files table at Sat Feb 21 22:30:39 2026
+created pdf_files table at Sat Feb 21 22:31:38 2026
+created jpeg_files table at Sat Feb 21 22:31:38 2026
+created xls_files table at Sat Feb 21 22:31:38 2026
+created xlsx_files table at Sat Feb 21 22:31:38 2026
+created csv_files table at Sat Feb 21 22:31:38 2026
+created MAximus Closing_files table at Sat Feb 21 22:31:38 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 22:31:38 2026
+created upload_files table at Sat Feb 21 22:31:38 2026
+created pdf_files table at Sat Feb 21 22:39:51 2026
+created jpeg_files table at Sat Feb 21 22:39:51 2026
+created xls_files table at Sat Feb 21 22:39:51 2026
+created xlsx_files table at Sat Feb 21 22:39:51 2026
+created csv_files table at Sat Feb 21 22:39:51 2026
+created MAximus Closing_files table at Sat Feb 21 22:39:51 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 22:39:51 2026
+created upload_files table at Sat Feb 21 22:39:51 2026
+created pdf_files table at Sat Feb 21 22:41:28 2026
+created jpeg_files table at Sat Feb 21 22:41:28 2026
+created xls_files table at Sat Feb 21 22:41:28 2026
+created xlsx_files table at Sat Feb 21 22:41:28 2026
+created csv_files table at Sat Feb 21 22:41:28 2026
+created MAximus Closing_files table at Sat Feb 21 22:41:28 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 22:41:28 2026
+created upload_files table at Sat Feb 21 22:41:28 2026
+created pdf_files table at Sat Feb 21 22:41:48 2026
+created jpeg_files table at Sat Feb 21 22:41:48 2026
+created xls_files table at Sat Feb 21 22:41:48 2026
+created xlsx_files table at Sat Feb 21 22:41:48 2026
+created csv_files table at Sat Feb 21 22:41:48 2026
+created MAximus Closing_files table at Sat Feb 21 22:41:48 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 22:41:48 2026
+created upload_files table at Sat Feb 21 22:41:48 2026
+created pdf_files table at Sat Feb 21 22:42:11 2026
+created jpeg_files table at Sat Feb 21 22:42:11 2026
+created xls_files table at Sat Feb 21 22:42:11 2026
+created xlsx_files table at Sat Feb 21 22:42:11 2026
+created csv_files table at Sat Feb 21 22:42:11 2026
+created MAximus Closing_files table at Sat Feb 21 22:42:11 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 22:42:11 2026
+created upload_files table at Sat Feb 21 22:42:11 2026
+created pdf_files table at Sat Feb 21 22:44:14 2026
+created jpeg_files table at Sat Feb 21 22:44:14 2026
+created xls_files table at Sat Feb 21 22:44:14 2026
+created xlsx_files table at Sat Feb 21 22:44:14 2026
+created csv_files table at Sat Feb 21 22:44:14 2026
+created MAximus Closing_files table at Sat Feb 21 22:44:14 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 22:44:14 2026
+created upload_files table at Sat Feb 21 22:44:14 2026
+created pdf_files table at Sat Feb 21 22:44:23 2026
+created jpeg_files table at Sat Feb 21 22:44:23 2026
+created xls_files table at Sat Feb 21 22:44:23 2026
+created xlsx_files table at Sat Feb 21 22:44:23 2026
+created csv_files table at Sat Feb 21 22:44:23 2026
+created MAximus Closing_files table at Sat Feb 21 22:44:23 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 22:44:23 2026
+created upload_files table at Sat Feb 21 22:44:23 2026
+created pdf_files table at Sat Feb 21 22:45:23 2026
+created jpeg_files table at Sat Feb 21 22:45:23 2026
+created xls_files table at Sat Feb 21 22:45:23 2026
+created xlsx_files table at Sat Feb 21 22:45:23 2026
+created csv_files table at Sat Feb 21 22:45:23 2026
+created MAximus Closing_files table at Sat Feb 21 22:45:23 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 22:45:23 2026
+created upload_files table at Sat Feb 21 22:45:23 2026
+created pdf_files table at Sat Feb 21 22:45:57 2026
+created jpeg_files table at Sat Feb 21 22:45:57 2026
+created xls_files table at Sat Feb 21 22:45:57 2026
+created xlsx_files table at Sat Feb 21 22:45:57 2026
+created csv_files table at Sat Feb 21 22:45:57 2026
+created MAximus Closing_files table at Sat Feb 21 22:45:57 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 22:45:57 2026
+created upload_files table at Sat Feb 21 22:45:57 2026
+created pdf_files table at Sat Feb 21 22:46:00 2026
+created jpeg_files table at Sat Feb 21 22:46:00 2026
+created xls_files table at Sat Feb 21 22:46:00 2026
+created xlsx_files table at Sat Feb 21 22:46:00 2026
+created csv_files table at Sat Feb 21 22:46:00 2026
+created MAximus Closing_files table at Sat Feb 21 22:46:00 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 22:46:00 2026
+created upload_files table at Sat Feb 21 22:46:00 2026
+created pdf_files table at Sat Feb 21 22:46:01 2026
+created jpeg_files table at Sat Feb 21 22:46:01 2026
+created xls_files table at Sat Feb 21 22:46:01 2026
+created xlsx_files table at Sat Feb 21 22:46:01 2026
+created csv_files table at Sat Feb 21 22:46:01 2026
+created MAximus Closing_files table at Sat Feb 21 22:46:01 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 22:46:01 2026
+created upload_files table at Sat Feb 21 22:46:01 2026
+created pdf_files table at Sat Feb 21 22:46:01 2026
+created jpeg_files table at Sat Feb 21 22:46:01 2026
+created xls_files table at Sat Feb 21 22:46:01 2026
+created xlsx_files table at Sat Feb 21 22:46:01 2026
+created csv_files table at Sat Feb 21 22:46:01 2026
+created MAximus Closing_files table at Sat Feb 21 22:46:01 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 22:46:01 2026
+created upload_files table at Sat Feb 21 22:46:01 2026
+created pdf_files table at Sat Feb 21 22:46:02 2026
+created jpeg_files table at Sat Feb 21 22:46:02 2026
+created xls_files table at Sat Feb 21 22:46:02 2026
+created xlsx_files table at Sat Feb 21 22:46:02 2026
+created csv_files table at Sat Feb 21 22:46:02 2026
+created MAximus Closing_files table at Sat Feb 21 22:46:02 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 22:46:02 2026
+created upload_files table at Sat Feb 21 22:46:02 2026
+created pdf_files table at Sat Feb 21 22:46:02 2026
+created jpeg_files table at Sat Feb 21 22:46:02 2026
+created xls_files table at Sat Feb 21 22:46:02 2026
+created xlsx_files table at Sat Feb 21 22:46:02 2026
+created csv_files table at Sat Feb 21 22:46:02 2026
+created MAximus Closing_files table at Sat Feb 21 22:46:02 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 22:46:02 2026
+created upload_files table at Sat Feb 21 22:46:02 2026
+created pdf_files table at Sat Feb 21 22:46:03 2026
+created jpeg_files table at Sat Feb 21 22:46:03 2026
+created xls_files table at Sat Feb 21 22:46:03 2026
+created xlsx_files table at Sat Feb 21 22:46:03 2026
+created csv_files table at Sat Feb 21 22:46:03 2026
+created MAximus Closing_files table at Sat Feb 21 22:46:03 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 22:46:03 2026
+created upload_files table at Sat Feb 21 22:46:03 2026
+created pdf_files table at Sat Feb 21 22:46:03 2026
+created jpeg_files table at Sat Feb 21 22:46:03 2026
+created xls_files table at Sat Feb 21 22:46:03 2026
+created xlsx_files table at Sat Feb 21 22:46:03 2026
+created csv_files table at Sat Feb 21 22:46:03 2026
+created MAximus Closing_files table at Sat Feb 21 22:46:03 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 22:46:03 2026
+created upload_files table at Sat Feb 21 22:46:03 2026
+created pdf_files table at Sat Feb 21 22:54:00 2026
+created jpeg_files table at Sat Feb 21 22:54:00 2026
+created xls_files table at Sat Feb 21 22:54:00 2026
+created xlsx_files table at Sat Feb 21 22:54:00 2026
+created csv_files table at Sat Feb 21 22:54:00 2026
+created MAximus Closing_files table at Sat Feb 21 22:54:00 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 22:54:00 2026
+created upload_files table at Sat Feb 21 22:54:00 2026
+created pdf_files table at Sat Feb 21 22:54:27 2026
+created jpeg_files table at Sat Feb 21 22:54:27 2026
+created xls_files table at Sat Feb 21 22:54:27 2026
+created xlsx_files table at Sat Feb 21 22:54:27 2026
+created csv_files table at Sat Feb 21 22:54:27 2026
+created MAximus Closing_files table at Sat Feb 21 22:54:27 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 22:54:27 2026
+created upload_files table at Sat Feb 21 22:54:27 2026
+created pdf_files table at Sat Feb 21 22:58:19 2026
+created jpeg_files table at Sat Feb 21 22:58:19 2026
+created xls_files table at Sat Feb 21 22:58:19 2026
+created xlsx_files table at Sat Feb 21 22:58:19 2026
+created csv_files table at Sat Feb 21 22:58:19 2026
+created MAximus Closing_files table at Sat Feb 21 22:58:19 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 22:58:19 2026
+created upload_files table at Sat Feb 21 22:58:19 2026
+created pdf_files table at Sat Feb 21 22:58:34 2026
+created jpeg_files table at Sat Feb 21 22:58:34 2026
+created xls_files table at Sat Feb 21 22:58:34 2026
+created xlsx_files table at Sat Feb 21 22:58:34 2026
+created csv_files table at Sat Feb 21 22:58:34 2026
+created MAximus Closing_files table at Sat Feb 21 22:58:34 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 22:58:34 2026
+created upload_files table at Sat Feb 21 22:58:34 2026
+created pdf_files table at Sat Feb 21 22:58:35 2026
+created jpeg_files table at Sat Feb 21 22:58:35 2026
+created xls_files table at Sat Feb 21 22:58:35 2026
+created xlsx_files table at Sat Feb 21 22:58:35 2026
+created csv_files table at Sat Feb 21 22:58:35 2026
+created MAximus Closing_files table at Sat Feb 21 22:58:35 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 22:58:35 2026
+created upload_files table at Sat Feb 21 22:58:35 2026
+created pdf_files table at Sat Feb 21 23:27:48 2026
+created jpeg_files table at Sat Feb 21 23:27:48 2026
+created xls_files table at Sat Feb 21 23:27:48 2026
+created xlsx_files table at Sat Feb 21 23:27:48 2026
+created csv_files table at Sat Feb 21 23:27:48 2026
+created MAximus Closing_files table at Sat Feb 21 23:27:48 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 23:27:48 2026
+created upload_files table at Sat Feb 21 23:27:48 2026
+created pdf_files table at Sat Feb 21 23:27:50 2026
+created jpeg_files table at Sat Feb 21 23:27:50 2026
+created xls_files table at Sat Feb 21 23:27:50 2026
+created xlsx_files table at Sat Feb 21 23:27:50 2026
+created csv_files table at Sat Feb 21 23:27:50 2026
+created MAximus Closing_files table at Sat Feb 21 23:27:50 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 23:27:50 2026
+created upload_files table at Sat Feb 21 23:27:50 2026
+created pdf_files table at Sat Feb 21 23:28:42 2026
+created jpeg_files table at Sat Feb 21 23:28:42 2026
+created xls_files table at Sat Feb 21 23:28:42 2026
+created xlsx_files table at Sat Feb 21 23:28:42 2026
+created csv_files table at Sat Feb 21 23:28:42 2026
+created MAximus Closing_files table at Sat Feb 21 23:28:42 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 23:28:42 2026
+created upload_files table at Sat Feb 21 23:28:42 2026
+created pdf_files table at Sat Feb 21 23:29:33 2026
+created jpeg_files table at Sat Feb 21 23:29:33 2026
+created xls_files table at Sat Feb 21 23:29:33 2026
+created xlsx_files table at Sat Feb 21 23:29:33 2026
+created csv_files table at Sat Feb 21 23:29:33 2026
+created MAximus Closing_files table at Sat Feb 21 23:29:33 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 23:29:33 2026
+created upload_files table at Sat Feb 21 23:29:33 2026
+created pdf_files table at Sat Feb 21 23:29:37 2026
+created jpeg_files table at Sat Feb 21 23:29:37 2026
+created xls_files table at Sat Feb 21 23:29:37 2026
+created xlsx_files table at Sat Feb 21 23:29:37 2026
+created csv_files table at Sat Feb 21 23:29:37 2026
+created MAximus Closing_files table at Sat Feb 21 23:29:37 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 23:29:37 2026
+created upload_files table at Sat Feb 21 23:29:37 2026
+created pdf_files table at Sat Feb 21 23:29:39 2026
+created jpeg_files table at Sat Feb 21 23:29:39 2026
+created xls_files table at Sat Feb 21 23:29:39 2026
+created xlsx_files table at Sat Feb 21 23:29:39 2026
+created csv_files table at Sat Feb 21 23:29:39 2026
+created MAximus Closing_files table at Sat Feb 21 23:29:39 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 23:29:39 2026
+created upload_files table at Sat Feb 21 23:29:39 2026
+created pdf_files table at Sat Feb 21 23:29:43 2026
+created jpeg_files table at Sat Feb 21 23:29:43 2026
+created xls_files table at Sat Feb 21 23:29:43 2026
+created xlsx_files table at Sat Feb 21 23:29:43 2026
+created csv_files table at Sat Feb 21 23:29:43 2026
+created MAximus Closing_files table at Sat Feb 21 23:29:43 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 23:29:43 2026
+created upload_files table at Sat Feb 21 23:29:43 2026
+created pdf_files table at Sat Feb 21 23:31:18 2026
+created jpeg_files table at Sat Feb 21 23:31:18 2026
+created xls_files table at Sat Feb 21 23:31:18 2026
+created xlsx_files table at Sat Feb 21 23:31:18 2026
+created csv_files table at Sat Feb 21 23:31:18 2026
+created MAximus Closing_files table at Sat Feb 21 23:31:18 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 23:31:18 2026
+created upload_files table at Sat Feb 21 23:31:18 2026
+created pdf_files table at Sat Feb 21 23:31:19 2026
+created jpeg_files table at Sat Feb 21 23:31:19 2026
+created xls_files table at Sat Feb 21 23:31:19 2026
+created xlsx_files table at Sat Feb 21 23:31:19 2026
+created csv_files table at Sat Feb 21 23:31:19 2026
+created MAximus Closing_files table at Sat Feb 21 23:31:19 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 23:31:19 2026
+created upload_files table at Sat Feb 21 23:31:19 2026
+created pdf_files table at Sat Feb 21 23:31:23 2026
+created jpeg_files table at Sat Feb 21 23:31:23 2026
+created xls_files table at Sat Feb 21 23:31:23 2026
+created xlsx_files table at Sat Feb 21 23:31:23 2026
+created csv_files table at Sat Feb 21 23:31:23 2026
+created MAximus Closing_files table at Sat Feb 21 23:31:23 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 23:31:23 2026
+created upload_files table at Sat Feb 21 23:31:23 2026
+created pdf_files table at Sat Feb 21 23:32:37 2026
+created jpeg_files table at Sat Feb 21 23:32:37 2026
+created xls_files table at Sat Feb 21 23:32:37 2026
+created xlsx_files table at Sat Feb 21 23:32:37 2026
+created csv_files table at Sat Feb 21 23:32:37 2026
+created MAximus Closing_files table at Sat Feb 21 23:32:37 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 23:32:37 2026
+created upload_files table at Sat Feb 21 23:32:37 2026
+created pdf_files table at Sat Feb 21 23:33:47 2026
+created jpeg_files table at Sat Feb 21 23:33:47 2026
+created xls_files table at Sat Feb 21 23:33:47 2026
+created xlsx_files table at Sat Feb 21 23:33:47 2026
+created csv_files table at Sat Feb 21 23:33:47 2026
+created MAximus Closing_files table at Sat Feb 21 23:33:47 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 23:33:47 2026
+created upload_files table at Sat Feb 21 23:33:47 2026
+created pdf_files table at Sat Feb 21 23:35:25 2026
+created jpeg_files table at Sat Feb 21 23:35:25 2026
+created xls_files table at Sat Feb 21 23:35:25 2026
+created xlsx_files table at Sat Feb 21 23:35:25 2026
+created csv_files table at Sat Feb 21 23:35:25 2026
+created MAximus Closing_files table at Sat Feb 21 23:35:25 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 23:35:25 2026
+created upload_files table at Sat Feb 21 23:35:25 2026
+created pdf_files table at Sat Feb 21 23:35:26 2026
+created jpeg_files table at Sat Feb 21 23:35:26 2026
+created xls_files table at Sat Feb 21 23:35:26 2026
+created xlsx_files table at Sat Feb 21 23:35:26 2026
+created csv_files table at Sat Feb 21 23:35:26 2026
+created MAximus Closing_files table at Sat Feb 21 23:35:26 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 23:35:26 2026
+created upload_files table at Sat Feb 21 23:35:26 2026
+created pdf_files table at Sat Feb 21 23:36:13 2026
+created jpeg_files table at Sat Feb 21 23:36:13 2026
+created xls_files table at Sat Feb 21 23:36:13 2026
+created xlsx_files table at Sat Feb 21 23:36:13 2026
+created csv_files table at Sat Feb 21 23:36:13 2026
+created MAximus Closing_files table at Sat Feb 21 23:36:13 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 23:36:13 2026
+created upload_files table at Sat Feb 21 23:36:13 2026
+created pdf_files table at Sat Feb 21 23:36:13 2026
+created jpeg_files table at Sat Feb 21 23:36:13 2026
+created xls_files table at Sat Feb 21 23:36:13 2026
+created xlsx_files table at Sat Feb 21 23:36:13 2026
+created csv_files table at Sat Feb 21 23:36:13 2026
+created MAximus Closing_files table at Sat Feb 21 23:36:13 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 23:36:13 2026
+created upload_files table at Sat Feb 21 23:36:13 2026
+created pdf_files table at Sat Feb 21 23:41:39 2026
+created jpeg_files table at Sat Feb 21 23:41:39 2026
+created xls_files table at Sat Feb 21 23:41:39 2026
+created xlsx_files table at Sat Feb 21 23:41:39 2026
+created csv_files table at Sat Feb 21 23:41:39 2026
+created MAximus Closing_files table at Sat Feb 21 23:41:39 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 23:41:39 2026
+created upload_files table at Sat Feb 21 23:41:39 2026
+created pdf_files table at Sat Feb 21 23:50:05 2026
+created jpeg_files table at Sat Feb 21 23:50:05 2026
+created xls_files table at Sat Feb 21 23:50:05 2026
+created xlsx_files table at Sat Feb 21 23:50:05 2026
+created csv_files table at Sat Feb 21 23:50:05 2026
+created MAximus Closing_files table at Sat Feb 21 23:50:05 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 23:50:05 2026
+created upload_files table at Sat Feb 21 23:50:05 2026
+created pdf_files table at Sat Feb 21 23:50:13 2026
+created jpeg_files table at Sat Feb 21 23:50:13 2026
+created xls_files table at Sat Feb 21 23:50:13 2026
+created xlsx_files table at Sat Feb 21 23:50:13 2026
+created csv_files table at Sat Feb 21 23:50:13 2026
+created MAximus Closing_files table at Sat Feb 21 23:50:13 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 23:50:13 2026
+created upload_files table at Sat Feb 21 23:50:13 2026
+created pdf_files table at Sat Feb 21 23:50:21 2026
+created jpeg_files table at Sat Feb 21 23:50:21 2026
+created xls_files table at Sat Feb 21 23:50:21 2026
+created xlsx_files table at Sat Feb 21 23:50:21 2026
+created csv_files table at Sat Feb 21 23:50:21 2026
+created MAximus Closing_files table at Sat Feb 21 23:50:21 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 23:50:21 2026
+created upload_files table at Sat Feb 21 23:50:21 2026
+created pdf_files table at Sat Feb 21 23:50:24 2026
+created jpeg_files table at Sat Feb 21 23:50:24 2026
+created xls_files table at Sat Feb 21 23:50:24 2026
+created xlsx_files table at Sat Feb 21 23:50:24 2026
+created csv_files table at Sat Feb 21 23:50:24 2026
+created MAximus Closing_files table at Sat Feb 21 23:50:24 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 23:50:24 2026
+created upload_files table at Sat Feb 21 23:50:24 2026
+created pdf_files table at Sat Feb 21 23:50:25 2026
+created jpeg_files table at Sat Feb 21 23:50:25 2026
+created xls_files table at Sat Feb 21 23:50:25 2026
+created xlsx_files table at Sat Feb 21 23:50:25 2026
+created csv_files table at Sat Feb 21 23:50:25 2026
+created MAximus Closing_files table at Sat Feb 21 23:50:25 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 23:50:25 2026
+created upload_files table at Sat Feb 21 23:50:25 2026
+created pdf_files table at Sat Feb 21 23:50:39 2026
+created jpeg_files table at Sat Feb 21 23:50:39 2026
+created xls_files table at Sat Feb 21 23:50:39 2026
+created xlsx_files table at Sat Feb 21 23:50:39 2026
+created csv_files table at Sat Feb 21 23:50:39 2026
+created MAximus Closing_files table at Sat Feb 21 23:50:39 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 23:50:39 2026
+created upload_files table at Sat Feb 21 23:50:39 2026
+created pdf_files table at Sat Feb 21 23:51:01 2026
+created jpeg_files table at Sat Feb 21 23:51:01 2026
+created xls_files table at Sat Feb 21 23:51:01 2026
+created xlsx_files table at Sat Feb 21 23:51:01 2026
+created csv_files table at Sat Feb 21 23:51:01 2026
+created MAximus Closing_files table at Sat Feb 21 23:51:01 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 23:51:01 2026
+created upload_files table at Sat Feb 21 23:51:01 2026
+created pdf_files table at Sat Feb 21 23:51:23 2026
+created jpeg_files table at Sat Feb 21 23:51:23 2026
+created xls_files table at Sat Feb 21 23:51:23 2026
+created xlsx_files table at Sat Feb 21 23:51:23 2026
+created csv_files table at Sat Feb 21 23:51:23 2026
+created MAximus Closing_files table at Sat Feb 21 23:51:23 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 23:51:23 2026
+created upload_files table at Sat Feb 21 23:51:23 2026
+created pdf_files table at Sat Feb 21 23:51:25 2026
+created jpeg_files table at Sat Feb 21 23:51:25 2026
+created xls_files table at Sat Feb 21 23:51:25 2026
+created xlsx_files table at Sat Feb 21 23:51:25 2026
+created csv_files table at Sat Feb 21 23:51:25 2026
+created MAximus Closing_files table at Sat Feb 21 23:51:25 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 23:51:25 2026
+created upload_files table at Sat Feb 21 23:51:25 2026
+created pdf_files table at Sat Feb 21 23:51:25 2026
+created jpeg_files table at Sat Feb 21 23:51:25 2026
+created xls_files table at Sat Feb 21 23:51:25 2026
+created xlsx_files table at Sat Feb 21 23:51:25 2026
+created csv_files table at Sat Feb 21 23:51:25 2026
+created MAximus Closing_files table at Sat Feb 21 23:51:25 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 23:51:25 2026
+created upload_files table at Sat Feb 21 23:51:25 2026
+created pdf_files table at Sat Feb 21 23:51:27 2026
+created jpeg_files table at Sat Feb 21 23:51:27 2026
+created xls_files table at Sat Feb 21 23:51:27 2026
+created xlsx_files table at Sat Feb 21 23:51:27 2026
+created csv_files table at Sat Feb 21 23:51:27 2026
+created MAximus Closing_files table at Sat Feb 21 23:51:27 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 23:51:27 2026
+created upload_files table at Sat Feb 21 23:51:27 2026
+created pdf_files table at Sat Feb 21 23:51:28 2026
+created jpeg_files table at Sat Feb 21 23:51:28 2026
+created xls_files table at Sat Feb 21 23:51:28 2026
+created xlsx_files table at Sat Feb 21 23:51:28 2026
+created csv_files table at Sat Feb 21 23:51:28 2026
+created MAximus Closing_files table at Sat Feb 21 23:51:28 2026
+created Maximus Closing Sales Extract_files table at Sat Feb 21 23:51:28 2026
+created upload_files table at Sat Feb 21 23:51:28 2026
+created pdf_files table at Sun Feb 22 00:07:44 2026
+created jpeg_files table at Sun Feb 22 00:07:44 2026
+created xls_files table at Sun Feb 22 00:07:44 2026
+created xlsx_files table at Sun Feb 22 00:07:44 2026
+created csv_files table at Sun Feb 22 00:07:44 2026
+created MAximus Closing_files table at Sun Feb 22 00:07:44 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 00:07:44 2026
+created upload_files table at Sun Feb 22 00:07:44 2026
+created pdf_files table at Sun Feb 22 00:07:59 2026
+created jpeg_files table at Sun Feb 22 00:07:59 2026
+created xls_files table at Sun Feb 22 00:07:59 2026
+created xlsx_files table at Sun Feb 22 00:07:59 2026
+created csv_files table at Sun Feb 22 00:07:59 2026
+created MAximus Closing_files table at Sun Feb 22 00:07:59 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 00:07:59 2026
+created upload_files table at Sun Feb 22 00:07:59 2026
+created pdf_files table at Sun Feb 22 00:08:53 2026
+created jpeg_files table at Sun Feb 22 00:08:53 2026
+created xls_files table at Sun Feb 22 00:08:53 2026
+created xlsx_files table at Sun Feb 22 00:08:53 2026
+created csv_files table at Sun Feb 22 00:08:53 2026
+created MAximus Closing_files table at Sun Feb 22 00:08:53 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 00:08:53 2026
+created upload_files table at Sun Feb 22 00:08:53 2026
+created pdf_files table at Sun Feb 22 00:08:54 2026
+created jpeg_files table at Sun Feb 22 00:08:54 2026
+created xls_files table at Sun Feb 22 00:08:54 2026
+created xlsx_files table at Sun Feb 22 00:08:54 2026
+created csv_files table at Sun Feb 22 00:08:54 2026
+created MAximus Closing_files table at Sun Feb 22 00:08:54 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 00:08:54 2026
+created upload_files table at Sun Feb 22 00:08:54 2026
+created pdf_files table at Sun Feb 22 00:08:58 2026
+created jpeg_files table at Sun Feb 22 00:08:58 2026
+created xls_files table at Sun Feb 22 00:08:58 2026
+created xlsx_files table at Sun Feb 22 00:08:58 2026
+created csv_files table at Sun Feb 22 00:08:58 2026
+created MAximus Closing_files table at Sun Feb 22 00:08:58 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 00:08:58 2026
+created upload_files table at Sun Feb 22 00:08:58 2026
+created pdf_files table at Sun Feb 22 00:11:26 2026
+created jpeg_files table at Sun Feb 22 00:11:26 2026
+created xls_files table at Sun Feb 22 00:11:26 2026
+created xlsx_files table at Sun Feb 22 00:11:26 2026
+created csv_files table at Sun Feb 22 00:11:26 2026
+created MAximus Closing_files table at Sun Feb 22 00:11:26 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 00:11:26 2026
+created upload_files table at Sun Feb 22 00:11:26 2026
+created pdf_files table at Sun Feb 22 00:11:41 2026
+created jpeg_files table at Sun Feb 22 00:11:41 2026
+created xls_files table at Sun Feb 22 00:11:41 2026
+created xlsx_files table at Sun Feb 22 00:11:41 2026
+created csv_files table at Sun Feb 22 00:11:41 2026
+created MAximus Closing_files table at Sun Feb 22 00:11:41 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 00:11:41 2026
+created upload_files table at Sun Feb 22 00:11:41 2026
+created pdf_files table at Sun Feb 22 00:11:56 2026
+created jpeg_files table at Sun Feb 22 00:11:56 2026
+created xls_files table at Sun Feb 22 00:11:56 2026
+created xlsx_files table at Sun Feb 22 00:11:56 2026
+created csv_files table at Sun Feb 22 00:11:56 2026
+created MAximus Closing_files table at Sun Feb 22 00:11:56 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 00:11:56 2026
+created upload_files table at Sun Feb 22 00:11:56 2026
+created pdf_files table at Sun Feb 22 00:17:10 2026
+created jpeg_files table at Sun Feb 22 00:17:10 2026
+created xls_files table at Sun Feb 22 00:17:10 2026
+created xlsx_files table at Sun Feb 22 00:17:10 2026
+created csv_files table at Sun Feb 22 00:17:10 2026
+created MAximus Closing_files table at Sun Feb 22 00:17:10 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 00:17:10 2026
+created upload_files table at Sun Feb 22 00:17:10 2026
+created pdf_files table at Sun Feb 22 00:18:13 2026
+created jpeg_files table at Sun Feb 22 00:18:13 2026
+created xls_files table at Sun Feb 22 00:18:13 2026
+created xlsx_files table at Sun Feb 22 00:18:13 2026
+created csv_files table at Sun Feb 22 00:18:13 2026
+created MAximus Closing_files table at Sun Feb 22 00:18:13 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 00:18:13 2026
+created upload_files table at Sun Feb 22 00:18:13 2026
+created pdf_files table at Sun Feb 22 00:20:27 2026
+created jpeg_files table at Sun Feb 22 00:20:27 2026
+created xls_files table at Sun Feb 22 00:20:27 2026
+created xlsx_files table at Sun Feb 22 00:20:27 2026
+created csv_files table at Sun Feb 22 00:20:27 2026
+created MAximus Closing_files table at Sun Feb 22 00:20:27 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 00:20:27 2026
+created upload_files table at Sun Feb 22 00:20:27 2026
+created pdf_files table at Sun Feb 22 00:21:29 2026
+created jpeg_files table at Sun Feb 22 00:21:29 2026
+created xls_files table at Sun Feb 22 00:21:29 2026
+created xlsx_files table at Sun Feb 22 00:21:29 2026
+created csv_files table at Sun Feb 22 00:21:29 2026
+created MAximus Closing_files table at Sun Feb 22 00:21:29 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 00:21:29 2026
+created upload_files table at Sun Feb 22 00:21:29 2026
+created pdf_files table at Sun Feb 22 00:26:21 2026
+created jpeg_files table at Sun Feb 22 00:26:21 2026
+created xls_files table at Sun Feb 22 00:26:21 2026
+created xlsx_files table at Sun Feb 22 00:26:21 2026
+created csv_files table at Sun Feb 22 00:26:21 2026
+created MAximus Closing_files table at Sun Feb 22 00:26:21 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 00:26:21 2026
+created upload_files table at Sun Feb 22 00:26:21 2026
+created pdf_files table at Sun Feb 22 00:26:26 2026
+created jpeg_files table at Sun Feb 22 00:26:26 2026
+created xls_files table at Sun Feb 22 00:26:26 2026
+created xlsx_files table at Sun Feb 22 00:26:26 2026
+created csv_files table at Sun Feb 22 00:26:26 2026
+created MAximus Closing_files table at Sun Feb 22 00:26:26 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 00:26:26 2026
+created upload_files table at Sun Feb 22 00:26:26 2026
+created pdf_files table at Sun Feb 22 00:27:54 2026
+created jpeg_files table at Sun Feb 22 00:27:54 2026
+created xls_files table at Sun Feb 22 00:27:54 2026
+created xlsx_files table at Sun Feb 22 00:27:54 2026
+created csv_files table at Sun Feb 22 00:27:54 2026
+created MAximus Closing_files table at Sun Feb 22 00:27:54 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 00:27:54 2026
+created upload_files table at Sun Feb 22 00:27:54 2026
+created pdf_files table at Sun Feb 22 00:31:16 2026
+created jpeg_files table at Sun Feb 22 00:31:16 2026
+created xls_files table at Sun Feb 22 00:31:16 2026
+created xlsx_files table at Sun Feb 22 00:31:16 2026
+created csv_files table at Sun Feb 22 00:31:16 2026
+created MAximus Closing_files table at Sun Feb 22 00:31:16 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 00:31:16 2026
+created upload_files table at Sun Feb 22 00:31:16 2026
+created pdf_files table at Sun Feb 22 00:44:09 2026
+created jpeg_files table at Sun Feb 22 00:44:09 2026
+created xls_files table at Sun Feb 22 00:44:09 2026
+created xlsx_files table at Sun Feb 22 00:44:09 2026
+created csv_files table at Sun Feb 22 00:44:09 2026
+created MAximus Closing_files table at Sun Feb 22 00:44:09 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 00:44:09 2026
+created upload_files table at Sun Feb 22 00:44:09 2026
+created pdf_files table at Sun Feb 22 08:53:13 2026
+created jpeg_files table at Sun Feb 22 08:53:13 2026
+created xls_files table at Sun Feb 22 08:53:13 2026
+created xlsx_files table at Sun Feb 22 08:53:13 2026
+created csv_files table at Sun Feb 22 08:53:13 2026
+created MAximus Closing_files table at Sun Feb 22 08:53:13 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 08:53:13 2026
+created upload_files table at Sun Feb 22 08:53:13 2026
+created pdf_files table at Sun Feb 22 09:02:04 2026
+created jpeg_files table at Sun Feb 22 09:02:04 2026
+created xls_files table at Sun Feb 22 09:02:04 2026
+created xlsx_files table at Sun Feb 22 09:02:04 2026
+created csv_files table at Sun Feb 22 09:02:04 2026
+created MAximus Closing_files table at Sun Feb 22 09:02:04 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 09:02:04 2026
+created upload_files table at Sun Feb 22 09:02:04 2026
+created pdf_files table at Sun Feb 22 09:02:44 2026
+created jpeg_files table at Sun Feb 22 09:02:44 2026
+created xls_files table at Sun Feb 22 09:02:44 2026
+created xlsx_files table at Sun Feb 22 09:02:44 2026
+created csv_files table at Sun Feb 22 09:02:44 2026
+created MAximus Closing_files table at Sun Feb 22 09:02:44 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 09:02:44 2026
+created upload_files table at Sun Feb 22 09:02:44 2026
+created pdf_files table at Sun Feb 22 09:14:22 2026
+created jpeg_files table at Sun Feb 22 09:14:22 2026
+created xls_files table at Sun Feb 22 09:14:22 2026
+created xlsx_files table at Sun Feb 22 09:14:22 2026
+created csv_files table at Sun Feb 22 09:14:22 2026
+created MAximus Closing_files table at Sun Feb 22 09:14:22 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 09:14:22 2026
+created upload_files table at Sun Feb 22 09:14:22 2026
+created pdf_files table at Sun Feb 22 09:16:12 2026
+created jpeg_files table at Sun Feb 22 09:16:12 2026
+created xls_files table at Sun Feb 22 09:16:12 2026
+created xlsx_files table at Sun Feb 22 09:16:12 2026
+created csv_files table at Sun Feb 22 09:16:12 2026
+created MAximus Closing_files table at Sun Feb 22 09:16:12 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 09:16:12 2026
+created upload_files table at Sun Feb 22 09:16:12 2026
+created pdf_files table at Sun Feb 22 09:16:27 2026
+created jpeg_files table at Sun Feb 22 09:16:27 2026
+created xls_files table at Sun Feb 22 09:16:27 2026
+created xlsx_files table at Sun Feb 22 09:16:27 2026
+created csv_files table at Sun Feb 22 09:16:27 2026
+created MAximus Closing_files table at Sun Feb 22 09:16:27 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 09:16:27 2026
+created upload_files table at Sun Feb 22 09:16:27 2026
+created pdf_files table at Sun Feb 22 09:18:03 2026
+created jpeg_files table at Sun Feb 22 09:18:03 2026
+created xls_files table at Sun Feb 22 09:18:03 2026
+created xlsx_files table at Sun Feb 22 09:18:03 2026
+created csv_files table at Sun Feb 22 09:18:03 2026
+created MAximus Closing_files table at Sun Feb 22 09:18:03 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 09:18:03 2026
+created upload_files table at Sun Feb 22 09:18:03 2026
+Sun Feb 22 09:18:03 2026 Failed PDF OCR Recognition on MAX-AHMEDABAD-BM_GJAHD02_sales_nipa jan 26_2026_02_02_16_16_48.xlsx as (sqlite3.OperationalError) unable to open database file
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+created pdf_files table at Sun Feb 22 09:20:13 2026
+created jpeg_files table at Sun Feb 22 09:20:13 2026
+created xls_files table at Sun Feb 22 09:20:13 2026
+created xlsx_files table at Sun Feb 22 09:20:13 2026
+created csv_files table at Sun Feb 22 09:20:13 2026
+created MAximus Closing_files table at Sun Feb 22 09:20:13 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 09:20:13 2026
+created upload_files table at Sun Feb 22 09:20:13 2026
+Sun Feb 22 09:20:13 2026 Failed PDF OCR Recognition on MAX-AHMEDABAD-BM_GJAHD04_sales_het jan 26_2026_02_02_16_12_51.xlsx as (sqlite3.OperationalError) unable to open database file
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+created pdf_files table at Sun Feb 22 09:22:24 2026
+created jpeg_files table at Sun Feb 22 09:22:24 2026
+created xls_files table at Sun Feb 22 09:22:24 2026
+created xlsx_files table at Sun Feb 22 09:22:24 2026
+created csv_files table at Sun Feb 22 09:22:24 2026
+created MAximus Closing_files table at Sun Feb 22 09:22:24 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 09:22:24 2026
+created upload_files table at Sun Feb 22 09:22:24 2026
+Sun Feb 22 09:22:24 2026 Failed PDF OCR Recognition on MAX-AHMEDABAD-BM_GJAHD04_sales_het jan_26_2026_02_02_16_11_38.xlsx as (sqlite3.OperationalError) unable to open database file
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+created pdf_files table at Sun Feb 22 09:24:08 2026
+created jpeg_files table at Sun Feb 22 09:24:08 2026
+created xls_files table at Sun Feb 22 09:24:08 2026
+created xlsx_files table at Sun Feb 22 09:24:08 2026
+created csv_files table at Sun Feb 22 09:24:08 2026
+created MAximus Closing_files table at Sun Feb 22 09:24:08 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 09:24:08 2026
+created upload_files table at Sun Feb 22 09:24:08 2026
+Sun Feb 22 09:24:08 2026 Failed PDF OCR Recognition on MAX-AHMEDABAD-BM_GJAHD05_sales_PULSE SS_2026_02_02_18_17_26.xlsx as (sqlite3.OperationalError) unable to open database file
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+created pdf_files table at Sun Feb 22 09:25:38 2026
+created jpeg_files table at Sun Feb 22 09:25:38 2026
+created xls_files table at Sun Feb 22 09:25:38 2026
+created xlsx_files table at Sun Feb 22 09:25:38 2026
+created csv_files table at Sun Feb 22 09:25:38 2026
+created MAximus Closing_files table at Sun Feb 22 09:25:38 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 09:25:38 2026
+created upload_files table at Sun Feb 22 09:25:38 2026
+Sun Feb 22 09:25:38 2026 Failed PDF OCR Recognition on MAX-AHMEDABAD-BM_GJGDN01_sales_krishna jan 26_2026_02_02_16_25_41.xlsx as (sqlite3.OperationalError) unable to open database file
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+created pdf_files table at Sun Feb 22 09:30:29 2026
+created jpeg_files table at Sun Feb 22 09:30:29 2026
+created xls_files table at Sun Feb 22 09:30:29 2026
+created xlsx_files table at Sun Feb 22 09:30:29 2026
+created csv_files table at Sun Feb 22 09:30:29 2026
+created MAximus Closing_files table at Sun Feb 22 09:30:29 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 09:30:29 2026
+created upload_files table at Sun Feb 22 09:30:29 2026
+Sun Feb 22 09:30:29 2026 Failed PDF OCR Recognition on MAX-AHMEDABAD-BM_GJSRT01_sales_k_2026_02_02_16_36_00.xlsx as (sqlite3.OperationalError) unable to open database file
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+created pdf_files table at Sun Feb 22 09:33:01 2026
+created jpeg_files table at Sun Feb 22 09:33:01 2026
+created xls_files table at Sun Feb 22 09:33:01 2026
+created xlsx_files table at Sun Feb 22 09:33:01 2026
+created csv_files table at Sun Feb 22 09:33:01 2026
+created MAximus Closing_files table at Sun Feb 22 09:33:01 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 09:33:01 2026
+created upload_files table at Sun Feb 22 09:33:01 2026
+Sun Feb 22 09:33:01 2026 Failed PDF OCR Recognition on MAX-AURANGABAD-BM_MHAUR01_sales_basant jan 26_2026_02_02_22_43_41.xlsx as (sqlite3.OperationalError) unable to open database file
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+created pdf_files table at Sun Feb 22 09:35:08 2026
+created jpeg_files table at Sun Feb 22 09:35:08 2026
+created xls_files table at Sun Feb 22 09:35:08 2026
+created xlsx_files table at Sun Feb 22 09:35:08 2026
+created csv_files table at Sun Feb 22 09:35:08 2026
+created MAximus Closing_files table at Sun Feb 22 09:35:08 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 09:35:08 2026
+created upload_files table at Sun Feb 22 09:35:08 2026
+Sun Feb 22 09:35:09 2026 Failed PDF OCR Recognition on MAX-AURANGABAD-BM_MHAUR02_sales_premier jan 26_2026_02_02_22_47_39.xlsx as (sqlite3.OperationalError) unable to open database file
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+created pdf_files table at Sun Feb 22 09:37:22 2026
+created jpeg_files table at Sun Feb 22 09:37:22 2026
+created xls_files table at Sun Feb 22 09:37:22 2026
+created xlsx_files table at Sun Feb 22 09:37:22 2026
+created csv_files table at Sun Feb 22 09:37:22 2026
+created MAximus Closing_files table at Sun Feb 22 09:37:22 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 09:37:22 2026
+created upload_files table at Sun Feb 22 09:37:22 2026
+Sun Feb 22 09:37:22 2026 Failed PDF OCR Recognition on MAX-AURANGABAD-BM_MHAUR05_sales_sahyog jan 26_2026_02_02_22_49_56.xlsx as (sqlite3.OperationalError) unable to open database file
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+created pdf_files table at Sun Feb 22 09:39:34 2026
+created jpeg_files table at Sun Feb 22 09:39:34 2026
+created xls_files table at Sun Feb 22 09:39:34 2026
+created xlsx_files table at Sun Feb 22 09:39:34 2026
+created csv_files table at Sun Feb 22 09:39:34 2026
+created MAximus Closing_files table at Sun Feb 22 09:39:34 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 09:39:34 2026
+created upload_files table at Sun Feb 22 09:39:34 2026
+Sun Feb 22 09:39:35 2026 Failed PDF OCR Recognition on MAX-AURANGABAD-BM_MHBED01_sales_STK_PULSE (21)_2026_02_02_22_38_09.xlsx as (sqlite3.OperationalError) unable to open database file
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+created pdf_files table at Sun Feb 22 09:41:17 2026
+created jpeg_files table at Sun Feb 22 09:41:17 2026
+created xls_files table at Sun Feb 22 09:41:17 2026
+created xlsx_files table at Sun Feb 22 09:41:17 2026
+created csv_files table at Sun Feb 22 09:41:17 2026
+created MAximus Closing_files table at Sun Feb 22 09:41:17 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 09:41:17 2026
+created upload_files table at Sun Feb 22 09:41:17 2026
+Sun Feb 22 09:41:17 2026 Failed PDF OCR Recognition on MAX-AURANGABAD-BM_MHBLD01_sales_kothari_2026_02_01_21_39_23.xlsx as (sqlite3.OperationalError) unable to open database file
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+created pdf_files table at Sun Feb 22 09:43:06 2026
+created jpeg_files table at Sun Feb 22 09:43:06 2026
+created xls_files table at Sun Feb 22 09:43:06 2026
+created xlsx_files table at Sun Feb 22 09:43:06 2026
+created csv_files table at Sun Feb 22 09:43:06 2026
+created MAximus Closing_files table at Sun Feb 22 09:43:06 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 09:43:06 2026
+created upload_files table at Sun Feb 22 09:43:06 2026
+Sun Feb 22 09:43:06 2026 Failed PDF OCR Recognition on MAX-AURANGABAD-BM_MHBLD02_sales_Rajat_2026_02_01_21_45_30.xlsx as (sqlite3.OperationalError) unable to open database file
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+created pdf_files table at Sun Feb 22 09:45:23 2026
+created jpeg_files table at Sun Feb 22 09:45:23 2026
+created xls_files table at Sun Feb 22 09:45:23 2026
+created xlsx_files table at Sun Feb 22 09:45:23 2026
+created csv_files table at Sun Feb 22 09:45:23 2026
+created MAximus Closing_files table at Sun Feb 22 09:45:23 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 09:45:23 2026
+created upload_files table at Sun Feb 22 09:45:23 2026
+Sun Feb 22 09:45:23 2026 Failed PDF OCR Recognition on MAX-AURANGABAD-BM_MHNSK06_sales_deepak with closing_2026_02_02_23_00_21.xlsx as (sqlite3.OperationalError) unable to open database file
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+created pdf_files table at Sun Feb 22 09:46:47 2026
+created jpeg_files table at Sun Feb 22 09:46:47 2026
+created xls_files table at Sun Feb 22 09:46:47 2026
+created xlsx_files table at Sun Feb 22 09:46:47 2026
+created csv_files table at Sun Feb 22 09:46:47 2026
+created MAximus Closing_files table at Sun Feb 22 09:46:47 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 09:46:47 2026
+created upload_files table at Sun Feb 22 09:46:47 2026
+Sun Feb 22 09:46:47 2026 Failed PDF OCR Recognition on MAX-AURANGABAD_MHJLN01_sales_MATOSHRI jan 26_2026_02_03_23_21_40.xlsx as (sqlite3.OperationalError) unable to open database file
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+created pdf_files table at Sun Feb 22 09:48:16 2026
+created jpeg_files table at Sun Feb 22 09:48:16 2026
+created xls_files table at Sun Feb 22 09:48:16 2026
+created xlsx_files table at Sun Feb 22 09:48:16 2026
+created csv_files table at Sun Feb 22 09:48:16 2026
+created MAximus Closing_files table at Sun Feb 22 09:48:16 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 09:48:16 2026
+created upload_files table at Sun Feb 22 09:48:16 2026
+Sun Feb 22 09:48:16 2026 Failed PDF OCR Recognition on MAX-BALANGIR_ORBOL01_sales_CHETANIA_2026_02_02_21_56_12.xlsx as (sqlite3.OperationalError) unable to open database file
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+created pdf_files table at Sun Feb 22 09:51:37 2026
+created jpeg_files table at Sun Feb 22 09:51:37 2026
+created xls_files table at Sun Feb 22 09:51:37 2026
+created xlsx_files table at Sun Feb 22 09:51:37 2026
+created csv_files table at Sun Feb 22 09:51:37 2026
+created MAximus Closing_files table at Sun Feb 22 09:51:37 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 09:51:37 2026
+created upload_files table at Sun Feb 22 09:51:37 2026
+Sun Feb 22 09:51:37 2026 Failed PDF OCR Recognition on MAX-BALANGIR_ORBOL03_sales_KRISHNA_2026_02_02_22_01_27.xlsx as (sqlite3.OperationalError) unable to open database file
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+created pdf_files table at Sun Feb 22 09:57:46 2026
+created jpeg_files table at Sun Feb 22 09:57:46 2026
+created xls_files table at Sun Feb 22 09:57:46 2026
+created xlsx_files table at Sun Feb 22 09:57:46 2026
+created csv_files table at Sun Feb 22 09:57:46 2026
+created MAximus Closing_files table at Sun Feb 22 09:57:46 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 09:57:46 2026
+created upload_files table at Sun Feb 22 09:57:46 2026
+Sun Feb 22 09:57:46 2026 Failed PDF OCR Recognition on MAX-BALANGIR_ORBOL04_sales_Modi_2026_02_01_20_44_41.xlsx as (sqlite3.OperationalError) unable to open database file
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+created pdf_files table at Sun Feb 22 09:59:46 2026
+created jpeg_files table at Sun Feb 22 09:59:46 2026
+created xls_files table at Sun Feb 22 09:59:46 2026
+created xlsx_files table at Sun Feb 22 09:59:46 2026
+created csv_files table at Sun Feb 22 09:59:46 2026
+created MAximus Closing_files table at Sun Feb 22 09:59:46 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 09:59:46 2026
+created upload_files table at Sun Feb 22 09:59:46 2026
+Sun Feb 22 09:59:46 2026 Failed PDF OCR Recognition on MAX-BALANGIR_ORBWP01_sales_AMRIT_2026_02_02_21_47_55.xlsx as (sqlite3.OperationalError) unable to open database file
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+Sun Feb 22 10:02:09 2026 Failed PDF OCR Recognition on MAX-BALANGIR_ORBWP01_sales_AMRIT_2026_02_02_21_47_55.xlsx as No objects to concatenate
+created pdf_files table at Sun Feb 22 10:18:27 2026
+created jpeg_files table at Sun Feb 22 10:18:27 2026
+created xls_files table at Sun Feb 22 10:18:28 2026
+created xlsx_files table at Sun Feb 22 10:18:28 2026
+created csv_files table at Sun Feb 22 10:18:28 2026
+created MAximus Closing_files table at Sun Feb 22 10:18:28 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 10:18:28 2026
+created upload_files table at Sun Feb 22 10:18:28 2026
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as (sqlite3.OperationalError) unable to open database file
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-BALESWAR_ORBLS02_sales_NBS_SalesAndStockStatement_2026_02_02_10_35_48.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-BALESWAR_ORBLS04_sales_pulse-jan-26_2026_02_02_11_05_27.PDF not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-BARDHAMAN-BM_WBGRB01_sales_MAXIMUS (4)_2026_02_04_00_03_02.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-BARDHAMAN-BM_WBHGL01_sales_REPORT_7DZ0MFM9Q_2026_02_03_23_25_59.PDF not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-BARDHAMAN-BM_WBHGL06_sales_305399_745-107_2026_02_03_23_14_36.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-BARDHAMAN-BM_WBMDN01_sales_RDESKT20260202114454_2026_02_03_23_44_54.PDF not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-BARDHAMAN-BM_WBMDN02_sales_MX__15__2026_02_03_23_54_33.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-BARDHAMAN-BM_WBSRA01_sales_PULSE-99_2026_02_03_23_34_35.PDF not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-BARDHAMAN-BM_WBTML01_sales_REPORT__4__2026_02_03_23_50_26.PDF not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-BARDHAMAN-BM_WBTRK01_sales_PULS (14)_2026_02_03_23_20_48.PDF not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-BAREILLY-BM_UPAGR04_sales_RN_2026_02_02_19_50_07.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-BAREILLY-BM_UPBRL01_sales_Drug deal STOCK_STATEMENT_COMPANY_PULSE_PULSEPHARMACEUTICALSMAXIMUS_2026_02_03_19_55_56.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-BARIPADA_ORBRP01_sales_NPULS1_SalesAndStockStatement-5_2026_02_03_22_24_01.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-BARIPADA_ORBRP03_sales_REPORT_7DZ0OZU7Z_2026_02_03_22_24_57.PDF not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-BARIPADA_ORKJR01_sales_pulse-6_2026_02_03_22_26_26.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-BELAGAVI_KABLG00010_sales_entro blagma_2026_02_03_12_10_33.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-BELAGAVI_KABLG01_sales_vardhman belgam_2026_02_03_12_13_50.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-BRAHMAPUR_ORBRM01_sales_PULPS-22_2026_02_02_16_50_51.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-BRAHMAPUR_ORBRM02_sales_PULSE_1_2026_02_02_16_41_29.PDF not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-BRAHMAPUR_ORBRM03_sales_Venkateswar Pharma _ Bam _ Jan, 2026_2026_02_03_16_19_53.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-BRAHMAPUR_ORJYP02_sales_Vijay Krishna Enterprises _ Bam _ Jan, 2026_2026_02_03_16_26_44.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-COIMBATORE_TNCBT01_sales_SRI RATHNA AGENCIES_JAN_26_2026_02_02_22_47_09.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-COIMBATORE_TNCBT02_sales_VIJAY PHARMA_JAN_26_2026_02_02_22_51_23.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-COIMBATORE_TNCBT03_sales_NAGAMMAI PHARMA_JAN_26_2026_02_02_22_42_52.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-DAVANAGERE_KADVG03_sales_AK Pharma davangeer_2026_02_03_12_47_17.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-GHAZIABAD-BM_UPGZB01_sales_REPORT_7DW14ZGS8 (1)_2026_02_02_08_02_55.PDF not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-GHAZIABAD-BM_UPMRB01_sales_AMAN_2026_02_02_08_05_01.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-GHAZIABAD-BM_UPMRT01_sales_pulse-16_2026_02_02_08_08_42.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-KALABURAGI_KAGLB04_sales_sri samgmseera  gulb_2026_02_03_12_38_22.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-KOLHAPUR-BM_MHAKJ01_sales_JANTA MAY 24_2026_02_01_22_35_29.Pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-KOLHAPUR-BM_MHIKJ01_sales_sanjay Jan 26_2026_02_02_23_41_45.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-KOLHAPUR-BM_MHKHP01_sales_NANCY JAN 26_2026_02_01_23_09_13.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-KOLHAPUR-BM_MHKHP02_sales_Yashshree January 2026_2026_02_03_20_48_05.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-KOLHAPUR-BM_MHMLP01_sales_DARSHAN JAN 26_2026_02_02_23_08_52.Pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-KOLHAPUR-BM_MHMRJ02_sales_prime jan 26_2026_02_02_23_29_17.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-KOLHAPUR-BM_MHMRJ03_sales_sangli llp jan 26_2026_02_02_23_25_19.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-KOLHAPUR-BM_MHSGL02_sales_Sevam jan 26_2026_02_02_23_33_45.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-KOLHAPUR-BM_MHSLP01_sales_Kanhaiya jan 26_2026_02_01_22_55_37.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-KOLHAPUR-BM_MHSLP02_sales_Jay Jan 26_2026_02_01_22_45_35.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-KOLHAPUR-BM_MHSLP03_sales_kothari co jan 26_2026_02_01_22_50_13.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-KOLHAPUR-BM_MHSTR01_sales_Maya jan 26_2026_02_02_23_16_17.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-KOLHAPUR-BM_MHSTR02_sales_omkar jan 26_2026_02_02_23_19_17.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-KOZHIKODE-1_KECLC01_sales_ashok drugs jan 26_2026_02_02_15_33_14.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-KOZHIKODE-1_KECLC02_sales_central jan 26_2026_02_02_13_20_38.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-KOZHIKODE-1_KECLC03_sales_Reliance jan 26_2026_02_02_13_00_31.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-KOZHIKODE-1_KECLC04_sales_SUNANDA ASSOCIATES jan 26_2026_02_02_13_29_16.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-KOZHIKODE-1_KECLT01_sales_city drugs Jan 26_2026_02_02_13_08_50.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-KOZHIKODE-BM_KEKNR01_sales_PULSE_MAXIMUS_StockAndSales_Jan_2026_2026_02_03_13_57_31.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-KOZHIKODE-BM_KEMJR01_sales_PULSE_PHARMACEUTICALS_MAXIMUS_StockAndSales_Jan_2026 (1)_2026_02_03_15_49_47.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-KOZHIKODE-BM_KEMJR02_sales_PULSE (MAXIMUS)_StockAndSales_Jan_2026_2026_02_03_15_45_24.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-KOZHIKODE-BM_KEMJR03_sales_pulse (1)_2026_02_03_16_23_25.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-KOZHIKODE-BM_KEPLK01_sales_Stock sales statement for the period 08072025  31072025 (2)_2026_02_03_16_20_12.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-KOZHIKODE-BM_KEPRI01_sales_PULSE MAXIMUS_StockAndSales_Jan_2026_2026_02_03_15_42_14.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-KOZHIKODE-BM_KETLY02_sales_PULSE_PHARMACEUTICALS__MAXIMUS__StockAndSales_Jan_2026_2026_02_03_13_59_11.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-KOZHIKODE-BM_KETRR01_sales_MAXIMUS(DIVISION OF PULSE) Jan-2026 (1)_2026_02_03_15_39_33.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-KOZHIKODE-BM_KETRR02_sales_SNS418 (2)_2026_02_03_15_32_25.PDF not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-KOZHIKODE-BM_KETRS01_sales_MAXIMUS - PULSE PHARMACEUTICALS_StockAndSales_Jan_2026_2026_02_03_16_07_01.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-KOZHIKODE-BM_KETRS04_sales_PULSE_PHARMACEUTICALS_MAXIMUS_StockAndSales_Jan_2026_2026_02_03_14_01_14.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-KURNOOL-BM_APATP01_sales_JAN 26 ATP SLBP SSS_2026_02_02_19_22_00.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-KURNOOL-BM_APATP05_sales_ATP JAN 26 ARUN SSS 1_2026_02_02_19_16_49.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-KURNOOL-BM_APKDP02_sales_JAN 26 KDP GAYATRI SSS 1_2026_02_02_19_41_11.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-KURNOOL-BM_APKRN01_sales_JAN 26 KNL SR SSS_2026_02_01_19_31_24.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-KURNOOL-BM_APKRN02_sales_JAN 26 KNL RK SSS 1_2026_02_02_19_36_00.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-KURNOOL-BM_APKRN03_sales_JAN 26 KNL AROGYA SSS_2026_02_01_19_39_50.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-KURNOOL-BM_APKRN04_sales_JAN 26 KNL SLV SSS 1_2026_02_02_19_13_04.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-KURNOOL-BM_APKRN05_sales_JAN 26 KNL VASAVI SSS_2026_02_02_19_01_27.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-KURNOOL-BM_APNLR01_sales_JAN 26 NEL SME SSS_2026_02_01_20_51_49.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-KURNOOL-BM_APNLR02_sales_JAN 26 NEL SURAKHA SSS 1_2026_02_02_19_51_55.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-KURNOOL-BM_APNLR03_sales_JAN 26 NEL DEVI SSS_2026_02_03_08_08_33.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-KURNOOL-BM_APNLR05_sales_JAN 26 NEL SMME SSS_2026_02_01_19_22_29.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-KURNOOL-BM_APONG01_sales_Stk_and_Sales_2026_02_02_16_34_26.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-KURNOOL-BM_APONG02_sales_Stock___Sales_Statement_02022026_133315_1_Pul (1)_2026_02_02_16_43_01.Pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-KURNOOL-BM_APONG03_sales_pulse_maximus (1)_2026_02_02_16_28_54.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-KURNOOL-BM_APONG04_sales_Stk_and_Sales296_2026_02_02_16_26_02.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-KURNOOL-BM_APPDT01_sales_JAN 26  KDP RAMAKRISHNA SSS_2026_02_01_19_14_34.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-KURNOOL-BM_APTPT01_sales_JAN 26 TPTY MK SSS_2026_02_03_11_39_21.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-KURNOOL-BM_APTPT02_sales_JAN 26 TPTY GLOBAL CARE SSS 1_2026_02_01_19_08_56.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-MADURAI-BM_TNSLM01_sales_SP MEDITECH JAN_26_2026_02_02_21_43_57.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-MADURAI-BM_TNSLM03_sales_SALEM AGENCIES_JAN_26_2026_02_02_21_49_21.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-MADURAI-BM_TNTNV04_sales_SRI NATARAJA AGENCIES_JAN_26_2026_02_02_22_24_18.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-MADURAI_TNMDU03_sales_SRI PUSHA AGENCIES_JAN_26_2026_02_03_18_30_23.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-MADURAI_TNMDU05_sales_PALEPU STATEMENT_JAN_26_2026_02_03_18_43_35.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-MYSURU_KAMYS03_sales_sri rama mysorer_2026_02_03_13_09_47.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-MYSURU_KAMYS04_sales_aswade mysore_2026_02_03_13_04_46.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-MYSURU_KAMYS06_sales_r s entro mysore_2026_02_03_13_30_26.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-NAGPUR-BM_MHAMR02_sales_Saikrupa Agn SS Jan26_2026_02_03_16_31_20.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-NAGPUR-BM_MHAMR03_sales_Fineline Agn SS Jan 26_2026_02_03_16_26_59.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-NAGPUR-BM_MHNGP04_sales_Agrawal Jan 26 SS_2026_02_03_17_06_43.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-PATNA-BM_BHARB01_sales_subam jan 2026_2026_02_03_22_42_18.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-PATNA-BM_BHGAY01_sales_a k aya jan 2026_2026_02_03_22_29_14.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-PATNA-BM_BHGYA01_sales_praati jan 2026_2026_02_03_22_38_43.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-PATNA-BM_BHPTN06_sales_balajee january 2026_2026_02_03_22_10_56.PDF not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-PATNA-BM_BHPTN07_sales_parijat jan 2026_2026_02_03_22_24_54.PDF not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-PUNE-BM_MHPNE02_sales_TAPADIYA PCMC_2026_02_01_19_21_26.Pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-PUNE-BM_MHPNE05_sales_MANIK PHARMA_2026_02_01_19_17_15.Pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-PUNE-BM_MHPNE07_sales_SHAH ENTER_2026_02_01_18_52_23.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-PUNE-BM_MHPNE09_sales_TAPADIYA PUNE_2026_02_01_19_06_27.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-PURNEA_BHPRN03_sales_PU-2_2026_02_03_17_42_28.PDF not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-PURNEA_BHPRN04_sales_KUNDAN_2026_02_03_19_24_11.PDF not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-SAMBALPUR-2_ORBRG01_sales_ACE Scanner_2026_02_01 saptarshi_2026_02_02_11_55_44.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-SAMBALPUR-2_ORBRG04_sales_PULSE_XD4U akash_2026_02_02_11_34_45.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-SAMBALPUR-2_ORSMB01_sales_PUL_2026_02_03_22_01_03.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-SAMBALPUR-2_ORSMB02_sales_StkSum-5_2026_02_03_22_16_48.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-SAMBALPUR-2_ORSMB03_sales_Durga Jan 26_2026_02_03_21_52_17.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-SAMBALPUR-2_ORSNG01_sales_NBBP_SalesAndStockStatement_2026_02_02_11_59_20.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-TIRUCHIRAPPALLI_TNTRY01_sales_stat Maximus_2026_02_03_17_36_11.PDF not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-TIRUCHIRAPPALLI_TNTRY02_sales_PDF Gallery_20260203_133156_2026_02_03_17_49_16.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-TIRUCHIRAPPALLI_TNTRY03_sales_PDF Gallery_20260203_133109_2026_02_03_18_03_26.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-VIJAYAWADA-BM_APELR03_sales_Sai Ganesh_2026_02_02_22_28_23.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-VIJAYAWADA-BM_APGDV01_sales_Bharghavi Jan_2026_02_02_22_56_23.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-VIJAYAWADA-BM_APGNT02_sales_Vijaya Sity feb_2026_02_02_22_08_34.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-VIJAYAWADA-BM_APGNT04_sales_VLMC Jan 26_2026_02_03_17_33_32.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-VIJAYAWADA-BM_APGNT05_sales_Gayatri Feb_2026_02_02_21_53_39.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-VIJAYAWADA-BM_APGNT06_sales_MK Feb_2026_02_02_22_05_26.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-VIJAYAWADA-BM_APNRP01_sales_Mohananda Feb_2026_02_02_21_50_32.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-VIJAYAWADA-BM_APVJW01_sales_SV Med jan_2026_02_02_23_11_03.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-VIJAYAWADA-BM_APVJW05_sales_Shree Sai Jan_2026_02_02_22_45_54.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-VIJAYAWADA-BM_APVJW11_sales_Sree Krishna Jan_2026_02_02_22_39_25.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-VIJAYAWADA-BM_APVJW13_sales_VB Jan_2026_02_02_22_42_21.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-VIJAYAWADA-BM_APVJW14_sales_Satya Jan_2026_02_02_23_01_32.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-VISAKHAPATNAM-BM_ACRJY0007_sales_Dwarakamayi Jan26_2026_02_03_13_41_29.Pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-VISAKHAPATNAM-BM_APAMP02_sales_PULSE JAN_2026_02_03_14_15_45.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-VISAKHAPATNAM-BM_APKKD01_sales_Kamala Jan26_2026_02_03_14_59_03.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-VISAKHAPATNAM-BM_APKKD02_sales_Krishna Corp Jan26_2026_02_03_15_18_25.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-VISAKHAPATNAM-BM_APKKD03_sales_Sai Prasanna Jan26_2026_02_03_15_04_14.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-VISAKHAPATNAM-BM_APKKD04_sales_Venkata Aditya Jan26_2026_02_03_15_07_38.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-VISAKHAPATNAM-BM_APRJY01_sales_Sai Sri Jan26_2026_02_03_14_12_36.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-VISAKHAPATNAM-BM_APRJY05_sales_Lakshmi Narayana Jan26_2026_02_03_14_09_03.PDF not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-VISAKHAPATNAM-BM_APSKL03_sales_Vinayaka Jan26_2026_02_03_15_39_04.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-VISAKHAPATNAM-BM_APSKL04_sales_New Om Sri Gayathri Jan26_2026_02_03_20_19_08.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-VISAKHAPATNAM-BM_APVSP03_sales_Sri KK Jan26_2026_02_03_15_55_36.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-VISAKHAPATNAM-BM_APVSP05_sales_Sai Suman Jan26_2026_02_03_15_48_27.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-VISAKHAPATNAM-BM_APVSP07_sales_STOCKANDSALESSUMMARISED_260203_155827_2026_02_03_16_05_24.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-VISAKHAPATNAM-BM_APVSP08_sales_MAXIMUS (4)_2026_02_03_18_46_52.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-WARANGAL-BM_TSJGT01_sales_Gangotri _2026_02_02_16_48_56.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-WARANGAL-BM_TSJGT02_sales_Nandini Statement  (2)_2026_02_02_16_47_55.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-WARANGAL-BM_TSKHM02_sales_Stock___Sales_Statement_02022026_091224_1_PL2 (2)_2026_02_02_21_05_38.Pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-WARANGAL-BM_TSKMR02_sales_Stock and Sale Report (Reps) - 2 - ABHIRAM MEDICAL AGENCIES (1)-3_2026_02_02_20_39_20.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-WARANGAL-BM_TSKRN01_sales_SAPTHAGIRI statement _2026_02_02_16_49_37.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-WARANGAL-BM_TSKRN04_sales_Vasavi Statement  (1)_2026_02_02_15_52_29.pdf not a file
+Sun Feb 22 10:18:28 2026 Failed PDF OCR Recognition on MAX-BALESWAR_ORBLS01_sales_NPALL_SalesAndStockStatement (2)_2026_02_02_10_49_48.xlsx as C:\Users\Dell\Downloads\Deepdoctection-main\skipped_pdf_file\MAX-WARANGAL-BM_TSNZB03_sales_REPORT_7DZ0OBR4Z_2026_02_02_20_19_47.PDF not a file
+created pdf_files table at Sun Feb 22 10:18:28 2026
+created jpeg_files table at Sun Feb 22 10:18:28 2026
+created xls_files table at Sun Feb 22 10:18:28 2026
+created xlsx_files table at Sun Feb 22 10:18:28 2026
+created csv_files table at Sun Feb 22 10:18:28 2026
+created MAximus Closing_files table at Sun Feb 22 10:18:28 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 10:18:28 2026
+created upload_files table at Sun Feb 22 10:18:28 2026
+created pdf_files table at Sun Feb 22 10:18:29 2026
+created jpeg_files table at Sun Feb 22 10:18:29 2026
+created xls_files table at Sun Feb 22 10:18:29 2026
+created xlsx_files table at Sun Feb 22 10:18:29 2026
+created csv_files table at Sun Feb 22 10:18:29 2026
+created MAximus Closing_files table at Sun Feb 22 10:18:29 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 10:18:29 2026
+created upload_files table at Sun Feb 22 10:18:29 2026
+created pdf_files table at Sun Feb 22 10:18:29 2026
+created jpeg_files table at Sun Feb 22 10:18:29 2026
+created xls_files table at Sun Feb 22 10:18:29 2026
+created xlsx_files table at Sun Feb 22 10:18:29 2026
+created csv_files table at Sun Feb 22 10:18:29 2026
+created MAximus Closing_files table at Sun Feb 22 10:18:29 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 10:18:29 2026
+created upload_files table at Sun Feb 22 10:18:29 2026
+created pdf_files table at Sun Feb 22 10:18:29 2026
+created jpeg_files table at Sun Feb 22 10:18:29 2026
+created xls_files table at Sun Feb 22 10:18:29 2026
+created xlsx_files table at Sun Feb 22 10:18:29 2026
+created csv_files table at Sun Feb 22 10:18:29 2026
+created MAximus Closing_files table at Sun Feb 22 10:18:29 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 10:18:29 2026
+created upload_files table at Sun Feb 22 10:18:29 2026
+created pdf_files table at Sun Feb 22 10:22:13 2026
+created jpeg_files table at Sun Feb 22 10:22:13 2026
+created xls_files table at Sun Feb 22 10:22:13 2026
+created xlsx_files table at Sun Feb 22 10:22:13 2026
+created csv_files table at Sun Feb 22 10:22:13 2026
+created MAximus Closing_files table at Sun Feb 22 10:22:13 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 10:22:13 2026
+created upload_files table at Sun Feb 22 10:22:13 2026
+created pdf_files table at Sun Feb 22 10:24:13 2026
+created jpeg_files table at Sun Feb 22 10:24:13 2026
+created xls_files table at Sun Feb 22 10:24:13 2026
+created xlsx_files table at Sun Feb 22 10:24:13 2026
+created csv_files table at Sun Feb 22 10:24:13 2026
+created MAximus Closing_files table at Sun Feb 22 10:24:13 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 10:24:13 2026
+created upload_files table at Sun Feb 22 10:24:13 2026
+Sun Feb 22 10:24:13 2026 Failed PDF OCR Recognition on MAX-AHMEDABAD-BM_GJAHD02_sales_nipa jan 26_2026_02_02_16_16_48.xlsx as (sqlite3.OperationalError) unable to open database file
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+created pdf_files table at Sun Feb 22 10:25:26 2026
+created jpeg_files table at Sun Feb 22 10:25:26 2026
+created xls_files table at Sun Feb 22 10:25:26 2026
+created xlsx_files table at Sun Feb 22 10:25:26 2026
+created csv_files table at Sun Feb 22 10:25:26 2026
+created MAximus Closing_files table at Sun Feb 22 10:25:26 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 10:25:26 2026
+created upload_files table at Sun Feb 22 10:25:26 2026
+Sun Feb 22 10:25:26 2026 Failed PDF OCR Recognition on MAX-AHMEDABAD-BM_GJAHD04_sales_het jan 26_2026_02_02_16_12_51.xlsx as (sqlite3.OperationalError) unable to open database file
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+created pdf_files table at Sun Feb 22 10:26:32 2026
+created jpeg_files table at Sun Feb 22 10:26:32 2026
+created xls_files table at Sun Feb 22 10:26:32 2026
+created xlsx_files table at Sun Feb 22 10:26:32 2026
+created csv_files table at Sun Feb 22 10:26:32 2026
+created MAximus Closing_files table at Sun Feb 22 10:26:32 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 10:26:32 2026
+created upload_files table at Sun Feb 22 10:26:32 2026
+Sun Feb 22 10:26:32 2026 Failed PDF OCR Recognition on MAX-AHMEDABAD-BM_GJAHD04_sales_het jan_26_2026_02_02_16_11_38.xlsx as (sqlite3.OperationalError) unable to open database file
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+created pdf_files table at Sun Feb 22 10:33:57 2026
+created jpeg_files table at Sun Feb 22 10:33:57 2026
+created xls_files table at Sun Feb 22 10:33:57 2026
+created xlsx_files table at Sun Feb 22 10:33:57 2026
+created csv_files table at Sun Feb 22 10:33:57 2026
+created MAximus Closing_files table at Sun Feb 22 10:33:57 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 10:33:57 2026
+created upload_files table at Sun Feb 22 10:33:57 2026
+created pdf_files table at Sun Feb 22 13:28:34 2026
+created jpeg_files table at Sun Feb 22 13:28:34 2026
+created xls_files table at Sun Feb 22 13:28:34 2026
+created xlsx_files table at Sun Feb 22 13:28:34 2026
+created csv_files table at Sun Feb 22 13:28:34 2026
+created MAximus Closing_files table at Sun Feb 22 13:28:34 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 13:28:34 2026
+created upload_files table at Sun Feb 22 13:28:34 2026
+created pdf_files table at Sun Feb 22 13:29:40 2026
+created jpeg_files table at Sun Feb 22 13:29:40 2026
+created xls_files table at Sun Feb 22 13:29:40 2026
+created xlsx_files table at Sun Feb 22 13:29:40 2026
+created csv_files table at Sun Feb 22 13:29:40 2026
+created MAximus Closing_files table at Sun Feb 22 13:29:40 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 13:29:40 2026
+created upload_files table at Sun Feb 22 13:29:40 2026
+Sun Feb 22 13:29:41 2026 Performed PDF OCR Recognition on MAX-AHMEDABAD-BM_GJAHD02_sales_nipa jan 26_2026_02_02_16_16_48.xlsx Successful
+created pdf_files table at Sun Feb 22 13:31:25 2026
+created jpeg_files table at Sun Feb 22 13:31:25 2026
+created xls_files table at Sun Feb 22 13:31:25 2026
+created xlsx_files table at Sun Feb 22 13:31:25 2026
+created csv_files table at Sun Feb 22 13:31:25 2026
+created MAximus Closing_files table at Sun Feb 22 13:31:25 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 13:31:25 2026
+created upload_files table at Sun Feb 22 13:31:25 2026
+created pdf_files table at Sun Feb 22 13:34:41 2026
+created jpeg_files table at Sun Feb 22 13:34:41 2026
+created xls_files table at Sun Feb 22 13:34:41 2026
+created xlsx_files table at Sun Feb 22 13:34:41 2026
+created csv_files table at Sun Feb 22 13:34:41 2026
+created MAximus Closing_files table at Sun Feb 22 13:34:41 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 13:34:41 2026
+created upload_files table at Sun Feb 22 13:34:41 2026
+Sun Feb 22 13:34:41 2026 Failed PDF OCR Recognition on MAX-AHMEDABAD-BM_GJAHD02_sales_nipa jan 26_2026_02_02_16_16_48.xlsx as (sqlite3.IntegrityError) UNIQUE constraint failed: pdf_files.index
+[SQL: INSERT INTO pdf_files ("index", "StockistCode", "0", "1", "2", "3", "4", "5", "6", "7", "8") VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)]
+[parameters: [(0, 'GJAHD02', 'B28000007 ', '28/05/2018 ', '8002.00 ', 'K28000008 ', '28/02/2019 ', '4798.00 ', 'B27000013 ', '27/05/2019 ', '13389.00 '), (1, 'GJAHD02', 'D30000017 ', '30/07/2019 ', '2542.00 ', 'F30000013 ', '30/09/2019 ', '7596.00 ', '127000001 ', '27/12/2019 ', '10414.00 '), (2, 'GJAHD02', 'D24000006 ', '24/07/2020 ', '6851.00 ', '122000016 ', '22/12/2020 ', '529.00 ', 'C22000023 ', '22/06/2021 ', '811.00 '), (3, 'GJAHD02', 'G25000019 ', '25/10/2021 ', '528.00 ', '122000021 ', '22/12/2021 ', '1755.00 ', 'K28000018 ', '28/02/2022 ', '3325.00 '), (4, 'GJAHD02', 'C30000009 ', '30/06/2022 ', '1107.00 ', 'E24000014 ', '24/08/2022 ', '11052.00 ', 'J25000015 ', '25/01/2023 ', '1610.00 '), (5, 'GJAHD02', ' ', ' ', ' ', ' ', ' ', ' ', ' ', None, None), (6, 'GJAHD02', 'Product Name ', 'Packing ', 'Opening ', 'Inward ', 'Sales ', 'Other ', 'Closing ', None, None), (7, 'GJAHD02', 'DEKSEL 60000 SYP ', '5ML ', '100 ', ' ', '15 ', ' ', '85 ', None, None)  ... displaying 10 of 13 total bound parameter sets ...  (11, 'GJAHD02', '*E stands for Short Expiry, N indicates ', 'Non Moving Stock. ', ' ', ' ', '3900.30 ', ' ', ' ', None, None), (12, 'GJAHD02', ' ', 'Monthly Sales and Stock Statement ', None, None, None, None, None, None, None)]]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+created pdf_files table at Sun Feb 22 13:47:02 2026
+created jpeg_files table at Sun Feb 22 13:47:02 2026
+created xls_files table at Sun Feb 22 13:47:02 2026
+created xlsx_files table at Sun Feb 22 13:47:02 2026
+created csv_files table at Sun Feb 22 13:47:02 2026
+created MAximus Closing_files table at Sun Feb 22 13:47:02 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 13:47:02 2026
+created upload_files table at Sun Feb 22 13:47:02 2026
+Sun Feb 22 13:47:02 2026 Performed PDF OCR Recognition on MAX-AHMEDABAD-BM_GJAHD02_sales_nipa jan 26_2026_02_02_16_16_48.xlsx Successful
+created pdf_files table at Sun Feb 22 13:48:04 2026
+created jpeg_files table at Sun Feb 22 13:48:04 2026
+created xls_files table at Sun Feb 22 13:48:04 2026
+created xlsx_files table at Sun Feb 22 13:48:04 2026
+created csv_files table at Sun Feb 22 13:48:04 2026
+created MAximus Closing_files table at Sun Feb 22 13:48:04 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 13:48:04 2026
+created upload_files table at Sun Feb 22 13:48:04 2026
+created pdf_files table at Sun Feb 22 13:48:10 2026
+created jpeg_files table at Sun Feb 22 13:48:10 2026
+created xls_files table at Sun Feb 22 13:48:10 2026
+created xlsx_files table at Sun Feb 22 13:48:10 2026
+created csv_files table at Sun Feb 22 13:48:10 2026
+created MAximus Closing_files table at Sun Feb 22 13:48:10 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 13:48:10 2026
+created upload_files table at Sun Feb 22 13:48:10 2026
+created pdf_files table at Sun Feb 22 13:48:13 2026
+created jpeg_files table at Sun Feb 22 13:48:13 2026
+created xls_files table at Sun Feb 22 13:48:13 2026
+created xlsx_files table at Sun Feb 22 13:48:13 2026
+created csv_files table at Sun Feb 22 13:48:13 2026
+created MAximus Closing_files table at Sun Feb 22 13:48:13 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 13:48:13 2026
+created upload_files table at Sun Feb 22 13:48:13 2026
+created pdf_files table at Sun Feb 22 13:51:52 2026
+created jpeg_files table at Sun Feb 22 13:51:52 2026
+created xls_files table at Sun Feb 22 13:51:52 2026
+created xlsx_files table at Sun Feb 22 13:51:52 2026
+created csv_files table at Sun Feb 22 13:51:52 2026
+created MAximus Closing_files table at Sun Feb 22 13:51:52 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 13:51:52 2026
+created upload_files table at Sun Feb 22 13:51:52 2026
+created pdf_files table at Sun Feb 22 13:54:32 2026
+created jpeg_files table at Sun Feb 22 13:54:32 2026
+created xls_files table at Sun Feb 22 13:54:32 2026
+created xlsx_files table at Sun Feb 22 13:54:32 2026
+created csv_files table at Sun Feb 22 13:54:32 2026
+created MAximus Closing_files table at Sun Feb 22 13:54:32 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 13:54:32 2026
+created upload_files table at Sun Feb 22 13:54:32 2026
+created pdf_files table at Sun Feb 22 13:54:41 2026
+created jpeg_files table at Sun Feb 22 13:54:41 2026
+created xls_files table at Sun Feb 22 13:54:41 2026
+created xlsx_files table at Sun Feb 22 13:54:41 2026
+created csv_files table at Sun Feb 22 13:54:41 2026
+created MAximus Closing_files table at Sun Feb 22 13:54:41 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 13:54:41 2026
+created upload_files table at Sun Feb 22 13:54:41 2026
+created pdf_files table at Sun Feb 22 13:54:42 2026
+created jpeg_files table at Sun Feb 22 13:54:42 2026
+created xls_files table at Sun Feb 22 13:54:42 2026
+created xlsx_files table at Sun Feb 22 13:54:42 2026
+created csv_files table at Sun Feb 22 13:54:42 2026
+created MAximus Closing_files table at Sun Feb 22 13:54:42 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 13:54:42 2026
+created upload_files table at Sun Feb 22 13:54:42 2026
+created pdf_files table at Sun Feb 22 13:55:37 2026
+created jpeg_files table at Sun Feb 22 13:55:37 2026
+created xls_files table at Sun Feb 22 13:55:37 2026
+created xlsx_files table at Sun Feb 22 13:55:37 2026
+created csv_files table at Sun Feb 22 13:55:37 2026
+created MAximus Closing_files table at Sun Feb 22 13:55:37 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 13:55:37 2026
+created upload_files table at Sun Feb 22 13:55:37 2026
+created pdf_files table at Sun Feb 22 14:06:01 2026
+created jpeg_files table at Sun Feb 22 14:06:01 2026
+created xls_files table at Sun Feb 22 14:06:01 2026
+created xlsx_files table at Sun Feb 22 14:06:01 2026
+created csv_files table at Sun Feb 22 14:06:01 2026
+created MAximus Closing_files table at Sun Feb 22 14:06:01 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 14:06:01 2026
+created upload_files table at Sun Feb 22 14:06:01 2026
+created pdf_files table at Sun Feb 22 14:06:05 2026
+created jpeg_files table at Sun Feb 22 14:06:05 2026
+created xls_files table at Sun Feb 22 14:06:05 2026
+created xlsx_files table at Sun Feb 22 14:06:05 2026
+created csv_files table at Sun Feb 22 14:06:05 2026
+created MAximus Closing_files table at Sun Feb 22 14:06:05 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 14:06:05 2026
+created upload_files table at Sun Feb 22 14:06:05 2026
+created pdf_files table at Sun Feb 22 14:26:43 2026
+created jpeg_files table at Sun Feb 22 14:26:43 2026
+created xls_files table at Sun Feb 22 14:26:43 2026
+created xlsx_files table at Sun Feb 22 14:26:43 2026
+created csv_files table at Sun Feb 22 14:26:43 2026
+created MAximus Closing_files table at Sun Feb 22 14:26:43 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 14:26:43 2026
+created upload_files table at Sun Feb 22 14:26:43 2026
+created pdf_files table at Sun Feb 22 14:26:44 2026
+created jpeg_files table at Sun Feb 22 14:26:44 2026
+created xls_files table at Sun Feb 22 14:26:44 2026
+created xlsx_files table at Sun Feb 22 14:26:44 2026
+created csv_files table at Sun Feb 22 14:26:44 2026
+created MAximus Closing_files table at Sun Feb 22 14:26:44 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 14:26:44 2026
+created upload_files table at Sun Feb 22 14:26:44 2026
+created pdf_files table at Sun Feb 22 14:32:50 2026
+created jpeg_files table at Sun Feb 22 14:32:50 2026
+created xls_files table at Sun Feb 22 14:32:50 2026
+created xlsx_files table at Sun Feb 22 14:32:50 2026
+created csv_files table at Sun Feb 22 14:32:50 2026
+created MAximus Closing_files table at Sun Feb 22 14:32:50 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 14:32:50 2026
+created upload_files table at Sun Feb 22 14:32:50 2026
+created pdf_files table at Sun Feb 22 14:34:51 2026
+created jpeg_files table at Sun Feb 22 14:34:51 2026
+created xls_files table at Sun Feb 22 14:34:51 2026
+created xlsx_files table at Sun Feb 22 14:34:51 2026
+created csv_files table at Sun Feb 22 14:34:51 2026
+created MAximus Closing_files table at Sun Feb 22 14:34:51 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 14:34:51 2026
+created upload_files table at Sun Feb 22 14:34:51 2026
+created pdf_files table at Sun Feb 22 14:44:26 2026
+created jpeg_files table at Sun Feb 22 14:44:26 2026
+created xls_files table at Sun Feb 22 14:44:26 2026
+created xlsx_files table at Sun Feb 22 14:44:26 2026
+created csv_files table at Sun Feb 22 14:44:26 2026
+created MAximus Closing_files table at Sun Feb 22 14:44:26 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 14:44:26 2026
+created upload_files table at Sun Feb 22 14:44:26 2026
+created pdf_files table at Sun Feb 22 14:44:26 2026
+created jpeg_files table at Sun Feb 22 14:44:26 2026
+created xls_files table at Sun Feb 22 14:44:26 2026
+created xlsx_files table at Sun Feb 22 14:44:26 2026
+created csv_files table at Sun Feb 22 14:44:26 2026
+created MAximus Closing_files table at Sun Feb 22 14:44:26 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 14:44:26 2026
+created upload_files table at Sun Feb 22 14:44:26 2026
+created pdf_files table at Sun Feb 22 14:46:03 2026
+created jpeg_files table at Sun Feb 22 14:46:03 2026
+created xls_files table at Sun Feb 22 14:46:03 2026
+created xlsx_files table at Sun Feb 22 14:46:03 2026
+created csv_files table at Sun Feb 22 14:46:03 2026
+created MAximus Closing_files table at Sun Feb 22 14:46:03 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 14:46:03 2026
+created upload_files table at Sun Feb 22 14:46:03 2026
+created pdf_files table at Sun Feb 22 14:47:01 2026
+created jpeg_files table at Sun Feb 22 14:47:01 2026
+created xls_files table at Sun Feb 22 14:47:01 2026
+created xlsx_files table at Sun Feb 22 14:47:01 2026
+created csv_files table at Sun Feb 22 14:47:01 2026
+created MAximus Closing_files table at Sun Feb 22 14:47:01 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 14:47:01 2026
+created upload_files table at Sun Feb 22 14:47:01 2026
+created pdf_files table at Sun Feb 22 14:49:34 2026
+created jpeg_files table at Sun Feb 22 14:49:34 2026
+created xls_files table at Sun Feb 22 14:49:34 2026
+created xlsx_files table at Sun Feb 22 14:49:34 2026
+created csv_files table at Sun Feb 22 14:49:34 2026
+created MAximus Closing_files table at Sun Feb 22 14:49:34 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 14:49:34 2026
+created upload_files table at Sun Feb 22 14:49:34 2026
+created pdf_files table at Sun Feb 22 14:50:02 2026
+created jpeg_files table at Sun Feb 22 14:50:02 2026
+created xls_files table at Sun Feb 22 14:50:02 2026
+created xlsx_files table at Sun Feb 22 14:50:02 2026
+created csv_files table at Sun Feb 22 14:50:02 2026
+created MAximus Closing_files table at Sun Feb 22 14:50:02 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 14:50:02 2026
+created upload_files table at Sun Feb 22 14:50:02 2026
+created pdf_files table at Sun Feb 22 14:50:49 2026
+created jpeg_files table at Sun Feb 22 14:50:49 2026
+created xls_files table at Sun Feb 22 14:50:49 2026
+created xlsx_files table at Sun Feb 22 14:50:49 2026
+created csv_files table at Sun Feb 22 14:50:49 2026
+created MAximus Closing_files table at Sun Feb 22 14:50:49 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 14:50:49 2026
+created upload_files table at Sun Feb 22 14:50:49 2026
+created pdf_files table at Sun Feb 22 14:50:55 2026
+created jpeg_files table at Sun Feb 22 14:50:55 2026
+created xls_files table at Sun Feb 22 14:50:55 2026
+created xlsx_files table at Sun Feb 22 14:50:55 2026
+created csv_files table at Sun Feb 22 14:50:55 2026
+created MAximus Closing_files table at Sun Feb 22 14:50:55 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 14:50:55 2026
+created upload_files table at Sun Feb 22 14:50:55 2026
+created pdf_files table at Sun Feb 22 14:54:18 2026
+created jpeg_files table at Sun Feb 22 14:54:18 2026
+created xls_files table at Sun Feb 22 14:54:18 2026
+created xlsx_files table at Sun Feb 22 14:54:18 2026
+created csv_files table at Sun Feb 22 14:54:18 2026
+created MAximus Closing_files table at Sun Feb 22 14:54:18 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 14:54:18 2026
+created upload_files table at Sun Feb 22 14:54:18 2026
+created pdf_files table at Sun Feb 22 14:54:41 2026
+created jpeg_files table at Sun Feb 22 14:54:41 2026
+created xls_files table at Sun Feb 22 14:54:41 2026
+created xlsx_files table at Sun Feb 22 14:54:41 2026
+created csv_files table at Sun Feb 22 14:54:41 2026
+created MAximus Closing_files table at Sun Feb 22 14:54:41 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 14:54:41 2026
+created upload_files table at Sun Feb 22 14:54:41 2026
+created pdf_files table at Sun Feb 22 14:57:37 2026
+created jpeg_files table at Sun Feb 22 14:57:37 2026
+created xls_files table at Sun Feb 22 14:57:37 2026
+created xlsx_files table at Sun Feb 22 14:57:37 2026
+created csv_files table at Sun Feb 22 14:57:37 2026
+created MAximus Closing_files table at Sun Feb 22 14:57:37 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 14:57:37 2026
+created upload_files table at Sun Feb 22 14:57:37 2026
+Downloaded upload file at Sun Feb 22 14:58:23 2026
+Split test and Date upload file at Sun Feb 22 14:58:25 2026
+created pdf_files table at Sun Feb 22 14:58:25 2026
+created jpeg_files table at Sun Feb 22 14:58:25 2026
+created xls_files table at Sun Feb 22 14:58:25 2026
+created xlsx_files table at Sun Feb 22 14:58:25 2026
+created csv_files table at Sun Feb 22 14:58:25 2026
+created MAximus Closing_files table at Sun Feb 22 14:58:25 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 14:58:25 2026
+created upload_files table at Sun Feb 22 14:58:25 2026
+uploaded to table upload_files at Sun Feb 22 14:58:27 2026
+Downloaded upload file at Sun Feb 22 15:00:31 2026
+Split test and Date upload file at Sun Feb 22 15:00:33 2026
+created pdf_files table at Sun Feb 22 15:00:33 2026
+created jpeg_files table at Sun Feb 22 15:00:33 2026
+created xls_files table at Sun Feb 22 15:00:33 2026
+created xlsx_files table at Sun Feb 22 15:00:33 2026
+created csv_files table at Sun Feb 22 15:00:33 2026
+created MAximus Closing_files table at Sun Feb 22 15:00:33 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 15:00:33 2026
+created upload_files table at Sun Feb 22 15:00:33 2026
+uploaded to table upload_files at Sun Feb 22 15:00:34 2026
+created pdf_files table at Sun Feb 22 15:02:31 2026
+created jpeg_files table at Sun Feb 22 15:02:31 2026
+created xls_files table at Sun Feb 22 15:02:31 2026
+created xlsx_files table at Sun Feb 22 15:02:31 2026
+created csv_files table at Sun Feb 22 15:02:31 2026
+created MAximus Closing_files table at Sun Feb 22 15:02:31 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 15:02:31 2026
+created upload_files table at Sun Feb 22 15:02:31 2026
+created pdf_files table at Sun Feb 22 15:05:40 2026
+created jpeg_files table at Sun Feb 22 15:05:40 2026
+created xls_files table at Sun Feb 22 15:05:40 2026
+created xlsx_files table at Sun Feb 22 15:05:40 2026
+created csv_files table at Sun Feb 22 15:05:40 2026
+created MAximus Closing_files table at Sun Feb 22 15:05:40 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 15:05:40 2026
+created upload_files table at Sun Feb 22 15:05:40 2026
+created pdf_files table at Sun Feb 22 15:05:40 2026
+created jpeg_files table at Sun Feb 22 15:05:40 2026
+created xls_files table at Sun Feb 22 15:05:40 2026
+created xlsx_files table at Sun Feb 22 15:05:40 2026
+created csv_files table at Sun Feb 22 15:05:40 2026
+created MAximus Closing_files table at Sun Feb 22 15:05:40 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 15:05:40 2026
+created upload_files table at Sun Feb 22 15:05:40 2026
+created pdf_files table at Sun Feb 22 15:05:52 2026
+created jpeg_files table at Sun Feb 22 15:05:52 2026
+created xls_files table at Sun Feb 22 15:05:52 2026
+created xlsx_files table at Sun Feb 22 15:05:52 2026
+created csv_files table at Sun Feb 22 15:05:52 2026
+created MAximus Closing_files table at Sun Feb 22 15:05:52 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 15:05:52 2026
+created upload_files table at Sun Feb 22 15:05:52 2026
+Downloaded upload file at Sun Feb 22 15:06:17 2026
+Split test and Date upload file at Sun Feb 22 15:06:18 2026
+created pdf_files table at Sun Feb 22 15:06:19 2026
+created jpeg_files table at Sun Feb 22 15:06:19 2026
+created xls_files table at Sun Feb 22 15:06:19 2026
+created xlsx_files table at Sun Feb 22 15:06:19 2026
+created csv_files table at Sun Feb 22 15:06:19 2026
+created MAximus Closing_files table at Sun Feb 22 15:06:19 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 15:06:19 2026
+created upload_files table at Sun Feb 22 15:06:19 2026
+uploaded to table upload_files at Sun Feb 22 15:06:19 2026
+created pdf_files table at Sun Feb 22 15:10:30 2026
+created jpeg_files table at Sun Feb 22 15:10:30 2026
+created xls_files table at Sun Feb 22 15:10:30 2026
+created xlsx_files table at Sun Feb 22 15:10:30 2026
+created csv_files table at Sun Feb 22 15:10:30 2026
+created MAximus Closing_files table at Sun Feb 22 15:10:30 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 15:10:30 2026
+created upload_files table at Sun Feb 22 15:10:30 2026
+created pdf_files table at Sun Feb 22 15:10:35 2026
+created jpeg_files table at Sun Feb 22 15:10:35 2026
+created xls_files table at Sun Feb 22 15:10:35 2026
+created xlsx_files table at Sun Feb 22 15:10:35 2026
+created csv_files table at Sun Feb 22 15:10:35 2026
+created MAximus Closing_files table at Sun Feb 22 15:10:35 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 15:10:35 2026
+created upload_files table at Sun Feb 22 15:10:35 2026
+created pdf_files table at Sun Feb 22 15:10:58 2026
+created jpeg_files table at Sun Feb 22 15:10:58 2026
+created xls_files table at Sun Feb 22 15:10:58 2026
+created xlsx_files table at Sun Feb 22 15:10:58 2026
+created csv_files table at Sun Feb 22 15:10:58 2026
+created MAximus Closing_files table at Sun Feb 22 15:10:58 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 15:10:58 2026
+created upload_files table at Sun Feb 22 15:10:58 2026
+created pdf_files table at Sun Feb 22 15:14:38 2026
+created jpeg_files table at Sun Feb 22 15:14:38 2026
+created xls_files table at Sun Feb 22 15:14:38 2026
+created xlsx_files table at Sun Feb 22 15:14:38 2026
+created csv_files table at Sun Feb 22 15:14:38 2026
+created MAximus Closing_files table at Sun Feb 22 15:14:38 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 15:14:38 2026
+created upload_files table at Sun Feb 22 15:14:38 2026
+created pdf_files table at Sun Feb 22 15:14:57 2026
+created jpeg_files table at Sun Feb 22 15:14:57 2026
+created xls_files table at Sun Feb 22 15:14:57 2026
+created xlsx_files table at Sun Feb 22 15:14:57 2026
+created csv_files table at Sun Feb 22 15:14:57 2026
+created MAximus Closing_files table at Sun Feb 22 15:14:57 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 15:14:57 2026
+created upload_files table at Sun Feb 22 15:14:57 2026
+Downloaded upload file at Sun Feb 22 15:15:14 2026
+Split test and Date upload file at Sun Feb 22 15:15:15 2026
+created pdf_files table at Sun Feb 22 15:15:15 2026
+created jpeg_files table at Sun Feb 22 15:15:15 2026
+created xls_files table at Sun Feb 22 15:15:15 2026
+created xlsx_files table at Sun Feb 22 15:15:15 2026
+created csv_files table at Sun Feb 22 15:15:15 2026
+created MAximus Closing_files table at Sun Feb 22 15:15:15 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 15:15:15 2026
+created upload_files table at Sun Feb 22 15:15:15 2026
+uploaded to table upload_files at Sun Feb 22 15:15:16 2026
+Downloaded upload file at Sun Feb 22 15:19:34 2026
+Split test and Date upload file at Sun Feb 22 15:19:35 2026
+created pdf_files table at Sun Feb 22 15:22:22 2026
+created jpeg_files table at Sun Feb 22 15:22:22 2026
+created xls_files table at Sun Feb 22 15:22:22 2026
+created xlsx_files table at Sun Feb 22 15:22:22 2026
+created csv_files table at Sun Feb 22 15:22:22 2026
+created MAximus Closing_files table at Sun Feb 22 15:22:22 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 15:22:22 2026
+created upload_files table at Sun Feb 22 15:22:22 2026
+created pdf_files table at Sun Feb 22 15:22:23 2026
+created jpeg_files table at Sun Feb 22 15:22:23 2026
+created xls_files table at Sun Feb 22 15:22:23 2026
+created xlsx_files table at Sun Feb 22 15:22:23 2026
+created csv_files table at Sun Feb 22 15:22:23 2026
+created MAximus Closing_files table at Sun Feb 22 15:22:23 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 15:22:23 2026
+created upload_files table at Sun Feb 22 15:22:23 2026
+created pdf_files table at Sun Feb 22 15:22:24 2026
+created jpeg_files table at Sun Feb 22 15:22:24 2026
+created xls_files table at Sun Feb 22 15:22:24 2026
+created xlsx_files table at Sun Feb 22 15:22:24 2026
+created csv_files table at Sun Feb 22 15:22:24 2026
+created MAximus Closing_files table at Sun Feb 22 15:22:24 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 15:22:24 2026
+created upload_files table at Sun Feb 22 15:22:24 2026
+created pdf_files table at Sun Feb 22 15:22:24 2026
+created jpeg_files table at Sun Feb 22 15:22:24 2026
+created xls_files table at Sun Feb 22 15:22:24 2026
+created xlsx_files table at Sun Feb 22 15:22:24 2026
+created csv_files table at Sun Feb 22 15:22:24 2026
+created MAximus Closing_files table at Sun Feb 22 15:22:24 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 15:22:24 2026
+created upload_files table at Sun Feb 22 15:22:24 2026
+created pdf_files table at Sun Feb 22 15:22:25 2026
+created jpeg_files table at Sun Feb 22 15:22:25 2026
+created xls_files table at Sun Feb 22 15:22:25 2026
+created xlsx_files table at Sun Feb 22 15:22:25 2026
+created csv_files table at Sun Feb 22 15:22:25 2026
+created MAximus Closing_files table at Sun Feb 22 15:22:25 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 15:22:25 2026
+created upload_files table at Sun Feb 22 15:22:25 2026
+created pdf_files table at Sun Feb 22 15:22:25 2026
+created jpeg_files table at Sun Feb 22 15:22:25 2026
+created xls_files table at Sun Feb 22 15:22:25 2026
+created xlsx_files table at Sun Feb 22 15:22:25 2026
+created csv_files table at Sun Feb 22 15:22:25 2026
+created MAximus Closing_files table at Sun Feb 22 15:22:25 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 15:22:25 2026
+created upload_files table at Sun Feb 22 15:22:25 2026
+Downloaded upload file at Sun Feb 22 15:22:40 2026
+Split test and Date upload file at Sun Feb 22 15:22:41 2026
+created pdf_files table at Sun Feb 22 15:22:41 2026
+created jpeg_files table at Sun Feb 22 15:22:41 2026
+created xls_files table at Sun Feb 22 15:22:41 2026
+created xlsx_files table at Sun Feb 22 15:22:41 2026
+created csv_files table at Sun Feb 22 15:22:41 2026
+created MAximus Closing_files table at Sun Feb 22 15:22:41 2026
+created Maximus Closing Sales Extract_files table at Sun Feb 22 15:22:41 2026
+created upload_files table at Sun Feb 22 15:22:41 2026
+uploaded to table upload_files at Sun Feb 22 15:22:42 2026
+Downloaded upload file at Sun Feb 22 15:23:22 2026
+Split test and Date upload file at Sun Feb 22 15:23:23 2026

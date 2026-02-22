@@ -1,0 +1,83 @@
+<html>
+        <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+   <style>
+          h1 {text-align: center;}
+          p {text-align: center;}
+          table {
+            text-align: center;
+          width: 100%;
+          }
+
+    </style>       
+        <link href=" {{url_for('static',path='//css//bootstrap.min.css') }} " rel="stylesheet"></link>
+        <link href="{{ url_for('static',path='\js\popper.min.js') }}" rel="stylesheet"></link>
+        <link href="{{ url_for('static',path='//js//bootstrap.js') }}"  rel="stylesheet"></link>
+            
+  </head>   
+        <body style="background-color:black;" >
+             
+             
+             <h1 style="color: aliceblue;">File Summary  <span class="badge text-bg-secondary"></span></h1> 
+             <h2 style="color: aliceblue;">Total number of files read:<span class="badge text-bg-secondary"> {{total_files}}</span></h2>
+             
+              
+             <div class="container text-center">
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Navbar</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="Index" href="/">Home Page</a>
+        </li>
+       
+        <li class="nav-item">
+          <a class="nav-link" aria="JPEG Files" href="/jpegs_file/">JPEG Files</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" aria="JPG Files" href="/jpgs_file/">JPG Files</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" aria="Png Files" href="/pngs_file">PNG Files</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" aria="PDF Files" href="/pdfs_file">PDF Files</a>
+        </li>
+     
+        <li class="nav-item">
+          <a class="nav-link" aria="xls Files" href="/xls_x_file/">xls Files</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" aria="xlsx Files" href="/xlsx_x_file/">xlsx Files</a>
+        </li>
+      
+        <li class="nav-item">
+          <a class="nav-link" aria="csv Files" href="/csv_x_file/">CSV Files</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" aria="Downloads" href="/downloads/">Download Files</a>
+        </li>
+       
+
+      </ul>
+          </div>
+  </div>
+</nav>
+    
+<br>
+<br>
+<div id="content">
+{% block content %}
+
+
+
+{% endblock %}
+</div>
+        </body>
+    </html>
